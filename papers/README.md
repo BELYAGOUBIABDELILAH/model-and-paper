@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **49** papers.
+Total indexed: **50** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents](./2026-11-29-drbench-pro-a-knowledge-centric-benchmark-for-professional-d.md)** ([Source](https://huggingface.co/papers/2611.34852))  
+  Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a report covers and how deeply it explores them. We introduce DRBench Pro, a benchmark that makes structured knowledge coverage the primary evaluation target.
 
 * **[Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models](./2026-11-28-solve-vision-with-code-coding-agents-are-stronger-visual-rea.md)** ([Source](https://huggingface.co/papers/2611.34813))  
   Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the frames rather than through language or code. Whether this native route is in fact the more reliable path to visual reasoning has not been tested against a symbolic alternative under the same conditi...
