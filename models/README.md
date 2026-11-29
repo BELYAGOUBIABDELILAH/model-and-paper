@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **51** models.
+Total indexed: **52** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[ai-sage/GigaChat4-708B-A41B](./2026-11-29-gigachat4-708b-a41b.md)** ([Source](https://huggingface.co/ai-sage/GigaChat4-708B-A41B))  
+  GigaChat4-708B-A41B is a text generation model from ai-sage. GigaChat 4 is the flagship hybrid model of the GigaChat family. It combines a Mixture-of-Experts (MoE) architecture with DeepSeek Sparse Attention (DSA) and Gated DeltaNet (GDN) with 708B total parameters and 41B active parameters per token. The model supports multilingual conversation, multi-step agentic tasks, tool calling, structured outputs, mathematical reasoning, coding, and question answering over long documents.
 
 * **[baidu/ERNIE-5.5-Flash-Preview](./2026-11-29-ernie-5-5-flash-preview.md)** ([Source](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview))  
   ERNIE-5.5-Flash-Preview is a text generation model from baidu. ERNIE 5.5 Flash Preview is designed to be inexpensive to serve. The savings come from three places: the architecture, the way the model is trained, and the serving kernels.
