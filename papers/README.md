@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **50** papers.
+Total indexed: **51** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[ShowNow: Fine-Grained Speculative Streaming for Responsive World Models](./2026-11-29-shownow-fine-grained-speculative-streaming-for-responsive-wo.md)** ([Source](https://huggingface.co/papers/2611.34693))  
+  Interactive world models must generate video continuously while responding promptly to user actions. Real-time throughput alone leaves input latency unresolved: coarse generation blocks delay action updates, and generation after input adds work to the response path. We introduce ShowNow, a fine-grained speculative streaming framework that uses computation available during playback to prepare action-conditioned futures before input arrives.
 
 * **[DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents](./2026-11-29-drbench-pro-a-knowledge-centric-benchmark-for-professional-d.md)** ([Source](https://huggingface.co/papers/2611.34852))  
   Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a report covers and how deeply it explores them. We introduce DRBench Pro, a benchmark that makes structured knowledge coverage the primary evaluation target.
