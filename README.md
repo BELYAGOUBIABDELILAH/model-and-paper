@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-49%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-50%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-51%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[baidu/ERNIE-5.5-Flash-Preview](./models/2026-11-29-ernie-5-5-flash-preview.md)** ([Source](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview))  
+  ERNIE-5.5-Flash-Preview is a text generation model from baidu. ERNIE 5.5 Flash Preview is designed to be inexpensive to serve. The savings come from three places: the architecture, the way the model is trained, and the serving kernels.
+
 * **[sand-ai/MAGI-2-preview](./models/2026-11-28-magi-2-preview.md)** ([Source](https://huggingface.co/sand-ai/MAGI-2-preview))  
   MAGI-2-preview is a image text to video model from sand-ai. There is a tag per commit as well, sandai/magi-2-preview: . Name that
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF](./models/2026-11-27-inkling-2-mini-gsq-rco-gguf.md)** ([Source](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF))  
   Inkling-2-Mini-GSQ-RCO-GGUF is a text generation model from ISTA-DASLab. Each build is a single GGUF named after its quantization identifier: Inkling-2-Mini-GSQ-RCO- .gguf. The bpw is the average bit-width over the whole file, 26.07B parameters.
-
-* **[nari-labs/Qwen3.8-27B-NariQ-GGUF](./models/2026-11-26-qwen3-8-27b-nariq-gguf.md)** ([Source](https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF))  
-  Qwen3.8-27B-NariQ-GGUF is a multimodal image and text understanding model from nari-labs. The sampling flags are the thinking-mode settings our scores used. -c 131072 fits a 24 GB GPU with little to spare;
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->50<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->51<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 

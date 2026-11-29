@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **50** models.
+Total indexed: **51** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[baidu/ERNIE-5.5-Flash-Preview](./2026-11-29-ernie-5-5-flash-preview.md)** ([Source](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview))  
+  ERNIE-5.5-Flash-Preview is a text generation model from baidu. ERNIE 5.5 Flash Preview is designed to be inexpensive to serve. The savings come from three places: the architecture, the way the model is trained, and the serving kernels.
 
 * **[sand-ai/MAGI-2-preview](./2026-11-28-magi-2-preview.md)** ([Source](https://huggingface.co/sand-ai/MAGI-2-preview))  
   MAGI-2-preview is a image text to video model from sand-ai. There is a tag per commit as well, sandai/magi-2-preview: . Name that
