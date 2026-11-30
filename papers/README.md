@@ -1,6 +1,6 @@
 # Research Papers Archive
 
-Total indexed: **52** papers.
+Total indexed: **53** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **52** papers.
 
 * **[LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model](./2026-11-30-lightdecision-1-an-open-vocabulary-probabilistic-multimodal.md)** ([Source](https://huggingface.co/papers/2611.37375))  
   A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that produce a probability distribution over a variable set o...
+
+* **[DMTP: A Better First Token for Block Drafting via MTP](./2026-11-30-dmtp-a-better-first-token-for-block-drafting-via-mtp.md)** ([Source](https://huggingface.co/papers/2611.37561))  
+  Speculative decoding accelerates Large Language Model (LLM) inference by verifying lightweight draft proposals in parallel. Parallel block drafters such as DFlash generate multiple candidates in a single pass, yet strict left-to-right verification discards the entire block whenever the first candidate is rejected. Conversely, native Multi-Token Prediction (MTP) modules trained alongside the target model offer strong first-token accuracy and out-of-distribution generalization, but incur serial latency when extend...
 
 * **[ShowNow: Fine-Grained Speculative Streaming for Responsive World Models](./2026-11-29-shownow-fine-grained-speculative-streaming-for-responsive-wo.md)** ([Source](https://huggingface.co/papers/2611.34693))  
   Interactive world models must generate video continuously while responding promptly to user actions. Real-time throughput alone leaves input latency unresolved: coarse generation blocks delay action updates, and generation after input adds work to the response path. We introduce ShowNow, a fine-grained speculative streaming framework that uses computation available during playback to prepare action-conditioned futures before input arrives.
