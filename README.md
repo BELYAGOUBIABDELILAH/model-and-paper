@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-52%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-53%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-54%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[inclusionAI/Ming-Image-0.2-Design](./models/2026-11-30-ming-image-0-2-design.md)** ([Source](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design))  
+  Ming-Image-0.2-Design is a text-to-image generation model from inclusionAI. create e-commerce hero images, UI design drafts, and spatial renderings. The
+
 * **[orcarouter/Inkling-2-Mini-abliterated-GGUF](./models/2026-11-30-inkling-2-mini-abliterated-gguf.md)** ([Source](https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF))  
   Inkling-2-Mini-abliterated-GGUF is a text generation model from orcarouter. Access to model orcarouter/Inkling-2-Mini-abliterated-GGUF is restricted. You must have access to it and be authenticated to access it. Please log in.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[sand-ai/MAGI-2-preview](./models/2026-11-28-magi-2-preview.md)** ([Source](https://huggingface.co/sand-ai/MAGI-2-preview))  
   MAGI-2-preview is a image text to video model from sand-ai. There is a tag per commit as well, sandai/magi-2-preview: . Name that
-
-* **[kandinskylab/Kandinsky-ImageSR-2.0](./models/2026-11-28-kandinsky-imagesr-2-0.md)** ([Source](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0))  
-  Kandinsky-ImageSR-2.0 is a image to image model from kandinskylab. default settings (tilebatchsize=1). Each time is the median of 5 full pipe(...) calls
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->53<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->54<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 

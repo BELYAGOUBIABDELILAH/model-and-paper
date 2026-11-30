@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **53** models.
+Total indexed: **54** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[inclusionAI/Ming-Image-0.2-Design](./2026-11-30-ming-image-0-2-design.md)** ([Source](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design))  
+  Ming-Image-0.2-Design is a text-to-image generation model from inclusionAI. create e-commerce hero images, UI design drafts, and spatial renderings. The
 
 * **[orcarouter/Inkling-2-Mini-abliterated-GGUF](./2026-11-30-inkling-2-mini-abliterated-gguf.md)** ([Source](https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF))  
   Inkling-2-Mini-abliterated-GGUF is a text generation model from orcarouter. Access to model orcarouter/Inkling-2-Mini-abliterated-GGUF is restricted. You must have access to it and be authenticated to access it. Please log in.
