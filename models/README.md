@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **52** models.
+Total indexed: **53** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[orcarouter/Inkling-2-Mini-abliterated-GGUF](./2026-11-30-inkling-2-mini-abliterated-gguf.md)** ([Source](https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF))  
+  Inkling-2-Mini-abliterated-GGUF is a text generation model from orcarouter. Access to model orcarouter/Inkling-2-Mini-abliterated-GGUF is restricted. You must have access to it and be authenticated to access it. Please log in.
 
 * **[ai-sage/GigaChat4-708B-A41B](./2026-11-29-gigachat4-708b-a41b.md)** ([Source](https://huggingface.co/ai-sage/GigaChat4-708B-A41B))  
   GigaChat4-708B-A41B is a text generation model from ai-sage. GigaChat 4 is the flagship hybrid model of the GigaChat family. It combines a Mixture-of-Experts (MoE) architecture with DeepSeek Sparse Attention (DSA) and Gated DeltaNet (GDN) with 708B total parameters and 41B active parameters per token. The model supports multilingual conversation, multi-step agentic tasks, tool calling, structured outputs, mathematical reasoning, coding, and question answering over long documents.

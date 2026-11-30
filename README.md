@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-51%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-52%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-53%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[orcarouter/Inkling-2-Mini-abliterated-GGUF](./models/2026-11-30-inkling-2-mini-abliterated-gguf.md)** ([Source](https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF))  
+  Inkling-2-Mini-abliterated-GGUF is a text generation model from orcarouter. Access to model orcarouter/Inkling-2-Mini-abliterated-GGUF is restricted. You must have access to it and be authenticated to access it. Please log in.
+
 * **[ai-sage/GigaChat4-708B-A41B](./models/2026-11-29-gigachat4-708b-a41b.md)** ([Source](https://huggingface.co/ai-sage/GigaChat4-708B-A41B))  
   GigaChat4-708B-A41B is a text generation model from ai-sage. GigaChat 4 is the flagship hybrid model of the GigaChat family. It combines a Mixture-of-Experts (MoE) architecture with DeepSeek Sparse Attention (DSA) and Gated DeltaNet (GDN) with 708B total parameters and 41B active parameters per token. The model supports multilingual conversation, multi-step agentic tasks, tool calling, structured outputs, mathematical reasoning, coding, and question answering over long documents.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[kandinskylab/Kandinsky-ImageSR-2.0](./models/2026-11-28-kandinsky-imagesr-2-0.md)** ([Source](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0))  
   Kandinsky-ImageSR-2.0 is a image to image model from kandinskylab. default settings (tilebatchsize=1). Each time is the median of 5 full pipe(...) calls
-
-* **[strata-engine/Inkling-2-Mini-Strata](./models/2026-11-27-inkling-2-mini-strata.md)** ([Source](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata))  
-  Inkling-2-Mini-Strata is a multimodal image and text understanding model from strata-engine. Inkling 2 Mini is Thinking Machines Lab's open-weights model made to run on local hardware. It is a looped transformer: the middle layers run three times for every token. It has 26.4B parameters and uses 3.4B per token (5.4B when the repeated passes are counted).
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->52<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->53<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
