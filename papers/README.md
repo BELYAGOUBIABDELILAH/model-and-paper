@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **53** papers.
+Total indexed: **54** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation](./2026-12-01-semantic-forcing-unfolding-semantic-evolution-for-streaming.md)** ([Source](https://huggingface.co/papers/2611.41909))  
+  Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis.
 
 * **[LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model](./2026-11-30-lightdecision-1-an-open-vocabulary-probabilistic-multimodal.md)** ([Source](https://huggingface.co/papers/2611.37375))  
   A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that produce a probability distribution over a variable set o...
