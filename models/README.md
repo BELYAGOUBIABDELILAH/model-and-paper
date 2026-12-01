@@ -1,6 +1,6 @@
 # Open-Source Models Archive
 
-Total indexed: **55** models.
+Total indexed: **56** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **55** models.
 
 * **[baidu/Unlimited-SVG](./2026-12-01-unlimited-svg.md)** ([Source](https://huggingface.co/baidu/Unlimited-SVG))  
   Unlimited-SVG is a multimodal image and text understanding model from baidu. On the decoding side, its mixture-of-experts (MoE) architecture activates only ~0.5B parameters per token. Minimal visual prefix meets sparse active compute: Unlimited SVG sustains real-time generation well past 10,000 tokens, making long-horizon, complex SVG conversion practical on a compact, locally deployable model rather than relying on heavy frontier APIs like GPT-6.2 Astra and Claude Fable 5.2.
+
+* **[ibm-granite/granite-docling-v2-2b](./2026-12-01-granite-docling-v2-2b.md)** ([Source](https://huggingface.co/ibm-granite/granite-docling-v2-2b))  
+  granite-docling-v2-2b is a multimodal image and text understanding model from ibm-granite. DocLang is an XML vocabulary for documents. Each element opens with its type, then its bounding box as four
 
 * **[inclusionAI/Ming-Image-0.2-Design](./2026-11-30-ming-image-0-2-design.md)** ([Source](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design))  
   Ming-Image-0.2-Design is a text-to-image generation model from inclusionAI. create e-commerce hero images, UI design drafts, and spatial renderings. The

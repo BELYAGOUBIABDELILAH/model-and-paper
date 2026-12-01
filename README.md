@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-54%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-55%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-56%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -63,6 +63,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 * **[baidu/Unlimited-SVG](./models/2026-12-01-unlimited-svg.md)** ([Source](https://huggingface.co/baidu/Unlimited-SVG))  
   Unlimited-SVG is a multimodal image and text understanding model from baidu. On the decoding side, its mixture-of-experts (MoE) architecture activates only ~0.5B parameters per token. Minimal visual prefix meets sparse active compute: Unlimited SVG sustains real-time generation well past 10,000 tokens, making long-horizon, complex SVG conversion practical on a compact, locally deployable model rather than relying on heavy frontier APIs like GPT-6.2 Astra and Claude Fable 5.2.
 
+* **[ibm-granite/granite-docling-v2-2b](./models/2026-12-01-granite-docling-v2-2b.md)** ([Source](https://huggingface.co/ibm-granite/granite-docling-v2-2b))  
+  granite-docling-v2-2b is a multimodal image and text understanding model from ibm-granite. DocLang is an XML vocabulary for documents. Each element opens with its type, then its bounding box as four
+
 * **[inclusionAI/Ming-Image-0.2-Design](./models/2026-11-30-ming-image-0-2-design.md)** ([Source](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design))  
   Ming-Image-0.2-Design is a text-to-image generation model from inclusionAI. create e-commerce hero images, UI design drafts, and spatial renderings. The
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[ai-sage/GigaChat4-708B-A41B](./models/2026-11-29-gigachat4-708b-a41b.md)** ([Source](https://huggingface.co/ai-sage/GigaChat4-708B-A41B))  
   GigaChat4-708B-A41B is a text generation model from ai-sage. GigaChat 4 is the flagship hybrid model of the GigaChat family. It combines a Mixture-of-Experts (MoE) architecture with DeepSeek Sparse Attention (DSA) and Gated DeltaNet (GDN) with 708B total parameters and 41B active parameters per token. The model supports multilingual conversation, multi-step agentic tasks, tool calling, structured outputs, mathematical reasoning, coding, and question answering over long documents.
-
-* **[baidu/ERNIE-5.5-Flash-Preview](./models/2026-11-29-ernie-5-5-flash-preview.md)** ([Source](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview))  
-  ERNIE-5.5-Flash-Preview is a text generation model from baidu. ERNIE 5.5 Flash Preview is designed to be inexpensive to serve. The savings come from three places: the architecture, the way the model is trained, and the serving kernels.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->55<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->56<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
