@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **56** models.
+Total indexed: **57** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[Amazon-FMR/Ergo](./2026-12-02-ergo.md)** ([Source](https://huggingface.co/Amazon-FMR/Ergo))  
+  Ergo is a text generation model from Amazon-FMR. Ergo is built to work as a coding agent, and an agent that can run commands can also delete files or expose credentials. We evaluated Ergo before release in three areas: harmful content, agentic behavior, and privacy. In each area we tested both sides: that Ergo declines what it should, and that it still helps with legitimate requests.
 
 * **[baidu/Unlimited-SVG](./2026-12-01-unlimited-svg.md)** ([Source](https://huggingface.co/baidu/Unlimited-SVG))  
   Unlimited-SVG is a multimodal image and text understanding model from baidu. On the decoding side, its mixture-of-experts (MoE) architecture activates only ~0.5B parameters per token. Minimal visual prefix meets sparse active compute: Unlimited SVG sustains real-time generation well past 10,000 tokens, making long-horizon, complex SVG conversion practical on a compact, locally deployable model rather than relying on heavy frontier APIs like GPT-6.2 Astra and Claude Fable 5.2.
