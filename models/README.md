@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **57** models.
+Total indexed: **58** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[google/cellgemma-e4b](./2026-12-03-cellgemma-e4b.md)** ([Source](https://huggingface.co/google/cellgemma-e4b))  
+  cellgemma-e4b is a text generation model from google. CellGemma is a lightweight, open model built by Google DeepMind on the Gemma 4 E4B architecture, fine-tuned for predicting cellular responses to perturbations. CellGemma is designed to process baseline gene expression together with perturbational information.
 
 * **[Amazon-FMR/Ergo](./2026-12-02-ergo.md)** ([Source](https://huggingface.co/Amazon-FMR/Ergo))  
   Ergo is a text generation model from Amazon-FMR. Ergo is built to work as a coding agent, and an agent that can run commands can also delete files or expose credentials. We evaluated Ergo before release in three areas: harmful content, agentic behavior, and privacy. In each area we tested both sides: that Ergo declines what it should, and that it still helps with legitimate requests.

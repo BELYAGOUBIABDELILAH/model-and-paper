@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-57%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-57%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-58%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[google/cellgemma-e4b](./models/2026-12-03-cellgemma-e4b.md)** ([Source](https://huggingface.co/google/cellgemma-e4b))  
+  cellgemma-e4b is a text generation model from google. CellGemma is a lightweight, open model built by Google DeepMind on the Gemma 4 E4B architecture, fine-tuned for predicting cellular responses to perturbations. CellGemma is designed to process baseline gene expression together with perturbational information.
+
 * **[Amazon-FMR/Ergo](./models/2026-12-02-ergo.md)** ([Source](https://huggingface.co/Amazon-FMR/Ergo))  
   Ergo is a text generation model from Amazon-FMR. Ergo is built to work as a coding agent, and an agent that can run commands can also delete files or expose credentials. We evaluated Ergo before release in three areas: harmful content, agentic behavior, and privacy. In each area we tested both sides: that Ergo declines what it should, and that it still helps with legitimate requests.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[inclusionAI/Ming-Image-0.2-Design](./models/2026-11-30-ming-image-0-2-design.md)** ([Source](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design))  
   Ming-Image-0.2-Design is a text-to-image generation model from inclusionAI. create e-commerce hero images, UI design drafts, and spatial renderings. The
-
-* **[orcarouter/Inkling-2-Mini-abliterated-GGUF](./models/2026-11-30-inkling-2-mini-abliterated-gguf.md)** ([Source](https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF))  
-  Inkling-2-Mini-abliterated-GGUF is a text generation model from orcarouter. Access to model orcarouter/Inkling-2-Mini-abliterated-GGUF is restricted. You must have access to it and be authenticated to access it. Please log in.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->57<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->58<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
