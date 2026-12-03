@@ -1,6 +1,6 @@
 # Research Papers Archive
 
-Total indexed: **58** papers.
+Total indexed: **59** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **58** papers.
 
 * **[EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](./2026-12-03-embodiverse-benchmarking-general-physical-intelligence-for-o.md)** ([Source](https://huggingface.co/papers/2612.04362))  
   Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline.
+
+* **[DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](./2026-12-03-diffusionpond-scalable-and-online-reinforcement-learning-for.md)** ([Source](https://huggingface.co/papers/2612.03900))  
+  Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL framework for few-step generators based solely on distribution matching over rollouts from the evo...
 
 * **[Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](./2026-12-02-video-models-as-generative-renderers-foundations-interfaces.md)** ([Source](https://huggingface.co/papers/2612.02428))  
   Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models u...
