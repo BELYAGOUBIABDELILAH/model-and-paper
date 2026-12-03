@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **58** models.
+Total indexed: **59** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[mistralai/Mistral-Multimodal-Embed-1B](./2026-12-03-mistral-multimodal-embed-1b.md)** ([Source](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B))  
+  Mistral-Multimodal-Embed-1B is a embeddings and feature extraction model from mistralai. into one shared 1,024-dimensional space. Matching text and visuals lie close together, so the same
 
 * **[google/cellgemma-e4b](./2026-12-03-cellgemma-e4b.md)** ([Source](https://huggingface.co/google/cellgemma-e4b))  
   cellgemma-e4b is a text generation model from google. CellGemma is a lightweight, open model built by Google DeepMind on the Gemma 4 E4B architecture, fine-tuned for predicting cellular responses to perturbations. CellGemma is designed to process baseline gene expression together with perturbational information.

@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-58%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-58%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-59%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[mistralai/Mistral-Multimodal-Embed-1B](./models/2026-12-03-mistral-multimodal-embed-1b.md)** ([Source](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B))  
+  Mistral-Multimodal-Embed-1B is a embeddings and feature extraction model from mistralai. into one shared 1,024-dimensional space. Matching text and visuals lie close together, so the same
+
 * **[google/cellgemma-e4b](./models/2026-12-03-cellgemma-e4b.md)** ([Source](https://huggingface.co/google/cellgemma-e4b))  
   cellgemma-e4b is a text generation model from google. CellGemma is a lightweight, open model built by Google DeepMind on the Gemma 4 E4B architecture, fine-tuned for predicting cellular responses to perturbations. CellGemma is designed to process baseline gene expression together with perturbational information.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[ibm-granite/granite-docling-v2-2b](./models/2026-12-01-granite-docling-v2-2b.md)** ([Source](https://huggingface.co/ibm-granite/granite-docling-v2-2b))  
   granite-docling-v2-2b is a multimodal image and text understanding model from ibm-granite. DocLang is an XML vocabulary for documents. Each element opens with its type, then its bounding box as four
-
-* **[inclusionAI/Ming-Image-0.2-Design](./models/2026-11-30-ming-image-0-2-design.md)** ([Source](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design))  
-  Ming-Image-0.2-Design is a text-to-image generation model from inclusionAI. create e-commerce hero images, UI design drafts, and spatial renderings. The
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->58<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->59<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
