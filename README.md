@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-59%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-59%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-60%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[Qwen/Qwen4-35B-A3B](./models/2026-12-04-qwen4-35b-a3b.md)** ([Source](https://huggingface.co/Qwen/Qwen4-35B-A3B))  
+  Qwen4-35B-A3B is a multimodal image and text understanding model from Qwen. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment.
+
 * **[mistralai/Mistral-Multimodal-Embed-1B](./models/2026-12-03-mistral-multimodal-embed-1b.md)** ([Source](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B))  
   Mistral-Multimodal-Embed-1B is a embeddings and feature extraction model from mistralai. into one shared 1,024-dimensional space. Matching text and visuals lie close together, so the same
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[baidu/Unlimited-SVG](./models/2026-12-01-unlimited-svg.md)** ([Source](https://huggingface.co/baidu/Unlimited-SVG))  
   Unlimited-SVG is a multimodal image and text understanding model from baidu. On the decoding side, its mixture-of-experts (MoE) architecture activates only ~0.5B parameters per token. Minimal visual prefix meets sparse active compute: Unlimited SVG sustains real-time generation well past 10,000 tokens, making long-horizon, complex SVG conversion practical on a compact, locally deployable model rather than relying on heavy frontier APIs like GPT-6.2 Astra and Claude Fable 5.2.
-
-* **[ibm-granite/granite-docling-v2-2b](./models/2026-12-01-granite-docling-v2-2b.md)** ([Source](https://huggingface.co/ibm-granite/granite-docling-v2-2b))  
-  granite-docling-v2-2b is a multimodal image and text understanding model from ibm-granite. DocLang is an XML vocabulary for documents. Each element opens with its type, then its bounding box as four
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->59<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->60<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 

@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **59** models.
+Total indexed: **60** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[Qwen/Qwen4-35B-A3B](./2026-12-04-qwen4-35b-a3b.md)** ([Source](https://huggingface.co/Qwen/Qwen4-35B-A3B))  
+  Qwen4-35B-A3B is a multimodal image and text understanding model from Qwen. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment.
 
 * **[mistralai/Mistral-Multimodal-Embed-1B](./2026-12-03-mistral-multimodal-embed-1b.md)** ([Source](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B))  
   Mistral-Multimodal-Embed-1B is a embeddings and feature extraction model from mistralai. into one shared 1,024-dimensional space. Matching text and visuals lie close together, so the same
