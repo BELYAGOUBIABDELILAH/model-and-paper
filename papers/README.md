@@ -1,6 +1,6 @@
 # Research Papers Archive
 
-Total indexed: **62** papers.
+Total indexed: **63** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **62** papers.
 
 * **[Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing](./2026-12-05-divide-and-accelerate-exploiting-source-target-asymmetry-for.md)** ([Source](https://huggingface.co/papers/2612.06310))  
   Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and target tokens, f...
+
+* **[ABot-World-0.5: Reliable Physical Intelligence via Scaling](./2026-12-05-abot-world-0-5-reliable-physical-intelligence-via-scaling.md)** ([Source](https://huggingface.co/papers/2612.05986))  
+  The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with interaction data and model capacity. Scaling from 150K to 1.2M samples more than doubles physical re...
 
 * **[Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents](./2026-12-04-signals-not-verdicts-stateful-runtime-protection-for-tool-us.md)** ([Source](https://huggingface.co/papers/2612.06137))  
   Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A State Tracker incrementally summarizes confirmed history into two isolated, verdict-free fields: Tas...
