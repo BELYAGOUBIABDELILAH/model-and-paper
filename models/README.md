@@ -1,6 +1,6 @@
 # Open-Source Models Archive
 
-Total indexed: **62** models.
+Total indexed: **63** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **62** models.
 
 * **[Qwen/Qwen4-35B-A3B-FP8](./2026-12-05-qwen4-35b-a3b-fp8.md)** ([Source](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8))  
   Qwen4-35B-A3B-FP8 is a multimodal image and text understanding model from Qwen. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment.
+
+* **[poseljacob/Inkling-2-Mini-tweet-v5](./2026-12-05-inkling-2-mini-tweet-v5.md)** ([Source](https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5))  
+  Inkling-2-Mini-tweet-v5 is a machine learning tasks model from poseljacob. It handles machine learning tasks. See the model card for full details on architecture, usage, and benchmarks.
 
 * **[Qwen/Qwen4-35B-A3B](./2026-12-04-qwen4-35b-a3b.md)** ([Source](https://huggingface.co/Qwen/Qwen4-35B-A3B))  
   Qwen4-35B-A3B is a multimodal image and text understanding model from Qwen. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment.

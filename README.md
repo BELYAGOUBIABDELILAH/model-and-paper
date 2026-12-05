@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-62%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-62%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-63%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -63,6 +63,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 * **[Qwen/Qwen4-35B-A3B-FP8](./models/2026-12-05-qwen4-35b-a3b-fp8.md)** ([Source](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8))  
   Qwen4-35B-A3B-FP8 is a multimodal image and text understanding model from Qwen. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment.
 
+* **[poseljacob/Inkling-2-Mini-tweet-v5](./models/2026-12-05-inkling-2-mini-tweet-v5.md)** ([Source](https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5))  
+  Inkling-2-Mini-tweet-v5 is a machine learning tasks model from poseljacob. It handles machine learning tasks. See the model card for full details on architecture, usage, and benchmarks.
+
 * **[Qwen/Qwen4-35B-A3B](./models/2026-12-04-qwen4-35b-a3b.md)** ([Source](https://huggingface.co/Qwen/Qwen4-35B-A3B))  
   Qwen4-35B-A3B is a multimodal image and text understanding model from Qwen. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[mistralai/Mistral-Multimodal-Embed-1B](./models/2026-12-03-mistral-multimodal-embed-1b.md)** ([Source](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B))  
   Mistral-Multimodal-Embed-1B is a embeddings and feature extraction model from mistralai. into one shared 1,024-dimensional space. Matching text and visuals lie close together, so the same
-
-* **[google/cellgemma-e4b](./models/2026-12-03-cellgemma-e4b.md)** ([Source](https://huggingface.co/google/cellgemma-e4b))  
-  cellgemma-e4b is a text generation model from google. CellGemma is a lightweight, open model built by Google DeepMind on the Gemma 4 E4B architecture, fine-tuned for predicting cellular responses to perturbations. CellGemma is designed to process baseline gene expression together with perturbational information.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->62<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->63<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
