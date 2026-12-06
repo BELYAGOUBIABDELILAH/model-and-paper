@@ -1,6 +1,6 @@
 # Open-Source Models Archive
 
-Total indexed: **64** models.
+Total indexed: **65** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **64** models.
 
 * **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](./2026-12-06-qwen4-35b-a3b-uncensored-gguf.md)** ([Source](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF))  
   Qwen4-35B-A3B-Uncensored-GGUF is a multimodal image and text understanding model from AtomicChat. Based on Qwen/Qwen4-35B-A3B, a multimodal mixture-of-experts model. The GGUFs include the edit. The standalone adapter is available for the original BF16 model.
+
+* **[google/medgemma-2-26B-A4B-it](./2026-12-06-medgemma-2-26b-a4b-it.md)** ([Source](https://huggingface.co/google/medgemma-2-26B-A4B-it))  
+  medgemma-2-26B-A4B-it is a multimodal image and text understanding model from google. Access to model google/medgemma-2-26B-A4B-it is restricted. You must have access to it and be authenticated to access it. Please log in.
 
 * **[Qwen/Qwen4-35B-A3B-FP8](./2026-12-05-qwen4-35b-a3b-fp8.md)** ([Source](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8))  
   Qwen4-35B-A3B-FP8 is a multimodal image and text understanding model from Qwen. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment.
