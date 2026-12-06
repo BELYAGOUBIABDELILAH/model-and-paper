@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-63%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-63%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-64%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](./models/2026-12-06-qwen4-35b-a3b-uncensored-gguf.md)** ([Source](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF))  
+  Qwen4-35B-A3B-Uncensored-GGUF is a multimodal image and text understanding model from AtomicChat. Based on Qwen/Qwen4-35B-A3B, a multimodal mixture-of-experts model. The GGUFs include the edit. The standalone adapter is available for the original BF16 model.
+
 * **[Qwen/Qwen4-35B-A3B-FP8](./models/2026-12-05-qwen4-35b-a3b-fp8.md)** ([Source](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8))  
   Qwen4-35B-A3B-FP8 is a multimodal image and text understanding model from Qwen. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[unsloth/Qwen4-35B-A3B-GGUF](./models/2026-12-04-qwen4-35b-a3b-gguf.md)** ([Source](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF))  
   Qwen4-35B-A3B-GGUF is a multimodal image and text understanding model from unsloth. At Alibaba, we embed model governance, guided by our six principles for AI development (human-centeredness, inclusivity and integrity, privacy protection, safety and reliability, trustworthiness and controllability, and open co-governance), throughout the entire model lifecycle, from initial design and research through development, training, deployment, and real-world application, ensuring responsible AI is built in by design, not added on as an afterthought. For software engineering training tasks, we have adde...
-
-* **[mistralai/Mistral-Multimodal-Embed-1B](./models/2026-12-03-mistral-multimodal-embed-1b.md)** ([Source](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B))  
-  Mistral-Multimodal-Embed-1B is a embeddings and feature extraction model from mistralai. into one shared 1,024-dimensional space. Matching text and visuals lie close together, so the same
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->63<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->64<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
