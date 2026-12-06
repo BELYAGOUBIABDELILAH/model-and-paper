@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **63** papers.
+Total indexed: **64** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](./2026-12-06-liteca-memory-efficient-feature-caching-for-diffusion-accele.md)** ([Source](https://huggingface.co/papers/2612.06318))  
+  Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead.
 
 * **[Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing](./2026-12-05-divide-and-accelerate-exploiting-source-target-asymmetry-for.md)** ([Source](https://huggingface.co/papers/2612.06310))  
   Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and target tokens, f...
