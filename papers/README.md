@@ -1,6 +1,6 @@
 # Research Papers Archive
 
-Total indexed: **66** papers.
+Total indexed: **67** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **66** papers.
 
 * **[MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](./2026-12-07-minimax-sparse-attention-2-hardware-efficient-long-context-m.md)** ([Source](https://huggingface.co/papers/2612.07395))  
   Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints.
+
+* **[CodeV: Taming Video Generation via Agentic Coding](./2026-12-07-codev-taming-video-generation-via-agentic-coding.md)** ([Source](https://huggingface.co/papers/2612.07890))  
+  Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion...
 
 * **[LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](./2026-12-06-liteca-memory-efficient-feature-caching-for-diffusion-accele.md)** ([Source](https://huggingface.co/papers/2612.06318))  
   Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead.
