@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **68** models.
+Total indexed: **69** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[google/medgemma-2-E4B-it](./2026-12-08-medgemma-2-e4b-it.md)** ([Source](https://huggingface.co/google/medgemma-2-E4B-it))  
+  medgemma-2-E4B-it is a any-to-any multimodal tasks model from google. Access to model google/medgemma-2-E4B-it is restricted. You must have access to it and be authenticated to access it. Please log in.
 
 * **[CohereLabs/cohere-transcribe-2.0](./2026-12-08-cohere-transcribe-2-0.md)** ([Source](https://huggingface.co/CohereLabs/cohere-transcribe-2.0))  
   cohere-transcribe-2.0 is a speech recognition model from CohereLabs. Cohere Transcribe 2 is an open-weight 2B-parameter speech recognition (ASR) model for 14 languages, and the successor to cohere-transcribe-03-2026. It adds word-level timestamps, detects the spoken language, and can produce either verbatim (as spoken) or clean transcripts. It is also a forced aligner.
