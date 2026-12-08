@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **67** models.
+Total indexed: **68** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[CohereLabs/cohere-transcribe-2.0](./2026-12-08-cohere-transcribe-2-0.md)** ([Source](https://huggingface.co/CohereLabs/cohere-transcribe-2.0))  
+  cohere-transcribe-2.0 is a speech recognition model from CohereLabs. Cohere Transcribe 2 is an open-weight 2B-parameter speech recognition (ASR) model for 14 languages, and the successor to cohere-transcribe-03-2026. It adds word-level timestamps, detects the spoken language, and can produce either verbatim (as spoken) or clean transcripts. It is also a forced aligner.
 
 * **[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](./2026-12-07-qwen4-35b-a3b-gsq-rco-gguf.md)** ([Source](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF))  
   Qwen4-35B-A3B-GSQ-RCO-GGUF is a text generation model from ISTA-DASLab. Qwen4-35B-A3B is a sparse mixture-of-experts model with 35B parameters, 3B of them active per token, plus a 20B-parameter n-gram embedding. Its 40 layers combine two kinds of attention: 30 use Gated DeltaNet linear attention and 10 use Qwen Sparse Attention, in a repeating pattern of three linear-attention layers followed by one sparse-attention layer. Every layer has 256 routed experts, of which 8 are active per token, plus one shared expert, and the context window is 1M tokens.
