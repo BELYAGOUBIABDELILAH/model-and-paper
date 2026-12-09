@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **69** papers.
+Total indexed: **70** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](./2026-12-09-rsi-exam-1-0-benchmarking-recursive-self-improvement-through.md)** ([Source](https://huggingface.co/papers/2612.12838))  
+  Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain ho...
 
 * **[Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](./2026-12-08-seoul-drive-model-turning-real-world-streets-into-programmab.md)** ([Source](https://huggingface.co/papers/2612.11222))  
   For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation.
