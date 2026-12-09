@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **69** models.
+Total indexed: **70** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[GensPI/Vidu-S3](./2026-12-09-vidu-s3.md)** ([Source](https://huggingface.co/GensPI/Vidu-S3))  
+  Vidu-S3 is a image-to-video generation model from GensPI. Vidu S3 offers two real-time video models. Both also support offline inference.
 
 * **[google/medgemma-2-E4B-it](./2026-12-08-medgemma-2-e4b-it.md)** ([Source](https://huggingface.co/google/medgemma-2-E4B-it))  
   medgemma-2-E4B-it is a any-to-any multimodal tasks model from google. Access to model google/medgemma-2-E4B-it is restricted. You must have access to it and be authenticated to access it. Please log in.

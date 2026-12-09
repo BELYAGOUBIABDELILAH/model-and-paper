@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-69%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-69%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-70%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[GensPI/Vidu-S3](./models/2026-12-09-vidu-s3.md)** ([Source](https://huggingface.co/GensPI/Vidu-S3))  
+  Vidu-S3 is a image-to-video generation model from GensPI. Vidu S3 offers two real-time video models. Both also support offline inference.
+
 * **[google/medgemma-2-E4B-it](./models/2026-12-08-medgemma-2-e4b-it.md)** ([Source](https://huggingface.co/google/medgemma-2-E4B-it))  
   medgemma-2-E4B-it is a any-to-any multimodal tasks model from google. Access to model google/medgemma-2-E4B-it is restricted. You must have access to it and be authenticated to access it. Please log in.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[openbmb/MiniCPM5-15B-A2.5B](./models/2026-12-07-minicpm5-15b-a2-5b.md)** ([Source](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B))  
   MiniCPM5-15B-A2.5B is a text generation model from openbmb. MiniCPM5-15B-A2.5B is a sparse Mixture-of-Experts (MoE) model in the MiniCPM5 series, designed for on-device agents.
-
-* **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](./models/2026-12-06-qwen4-35b-a3b-uncensored-gguf.md)** ([Source](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF))  
-  Qwen4-35B-A3B-Uncensored-GGUF is a multimodal image and text understanding model from AtomicChat. Based on Qwen/Qwen4-35B-A3B, a multimodal mixture-of-experts model. The GGUFs include the edit. The standalone adapter is available for the original BF16 model.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->69<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->70<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
