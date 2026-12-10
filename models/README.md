@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **70** models.
+Total indexed: **71** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[strata-engine/Qwen4-35B-A3B-Strata](./2026-12-10-qwen4-35b-a3b-strata.md)** ([Source](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata))  
+  Qwen4-35B-A3B-Strata is a text generation model from strata-engine. Qwen4-35B-A3B is a free, open AI model from the Qwen team at Alibaba. It has 35 billion parameters, but for each word it writes it only uses a small part of itself, about 3 billion. Strata builds on that.
 
 * **[GensPI/Vidu-S3](./2026-12-09-vidu-s3.md)** ([Source](https://huggingface.co/GensPI/Vidu-S3))  
   Vidu-S3 is a image-to-video generation model from GensPI. Vidu S3 offers two real-time video models. Both also support offline inference.
