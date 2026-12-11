@@ -1,6 +1,6 @@
 # Open-Source Models Archive
 
-Total indexed: **73** models.
+Total indexed: **74** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **73** models.
 
 * **[Nanbeige/Nanbeige4.3-3B](./2026-12-11-nanbeige4-3-3b.md)** ([Source](https://huggingface.co/Nanbeige/Nanbeige4.3-3B))  
   Nanbeige4.3-3B is a text generation model from Nanbeige. Nanbeige4.3-3B is a compact agentic model built on Nanbeige4.2-3B, featuring a Looped Transformer architecture with only 3B non-embedding parameters. Spanning coding, tool use, professional office work, deep research, and reasoning, it outperforms all ≤4B baselines and leads larger 9B, 15B models overall, while generalizing reliably across diverse agent harnesses and supporting a fast Non-Thinking mode for responsive local workflows.
+
+* **[ideogram-ai/Ideogram-4.6-dev-Comfy](./2026-12-11-ideogram-4-6-dev-comfy.md)** ([Source](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy))  
+  Ideogram-4.6-dev-Comfy is a image to image model from ideogram-ai. Access to model ideogram-ai/Ideogram-4.6-dev-Comfy is restricted. You must have access to it and be authenticated to access it. Please log in.
 
 * **[strata-engine/Qwen4-35B-A3B-Strata](./2026-12-10-qwen4-35b-a3b-strata.md)** ([Source](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata))  
   Qwen4-35B-A3B-Strata is a text generation model from strata-engine. Qwen4-35B-A3B is a free, open AI model from the Qwen team at Alibaba. It has 35 billion parameters, but for each word it writes it only uses a small part of itself, about 3 billion. Strata builds on that.

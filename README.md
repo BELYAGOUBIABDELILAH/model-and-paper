@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-73%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-73%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-74%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -63,6 +63,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 * **[Nanbeige/Nanbeige4.3-3B](./models/2026-12-11-nanbeige4-3-3b.md)** ([Source](https://huggingface.co/Nanbeige/Nanbeige4.3-3B))  
   Nanbeige4.3-3B is a text generation model from Nanbeige. Nanbeige4.3-3B is a compact agentic model built on Nanbeige4.2-3B, featuring a Looped Transformer architecture with only 3B non-embedding parameters. Spanning coding, tool use, professional office work, deep research, and reasoning, it outperforms all ≤4B baselines and leads larger 9B, 15B models overall, while generalizing reliably across diverse agent harnesses and supporting a fast Non-Thinking mode for responsive local workflows.
 
+* **[ideogram-ai/Ideogram-4.6-dev-Comfy](./models/2026-12-11-ideogram-4-6-dev-comfy.md)** ([Source](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy))  
+  Ideogram-4.6-dev-Comfy is a image to image model from ideogram-ai. Access to model ideogram-ai/Ideogram-4.6-dev-Comfy is restricted. You must have access to it and be authenticated to access it. Please log in.
+
 * **[strata-engine/Qwen4-35B-A3B-Strata](./models/2026-12-10-qwen4-35b-a3b-strata.md)** ([Source](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata))  
   Qwen4-35B-A3B-Strata is a text generation model from strata-engine. Qwen4-35B-A3B is a free, open AI model from the Qwen team at Alibaba. It has 35 billion parameters, but for each word it writes it only uses a small part of itself, about 3 billion. Strata builds on that.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[GensPI/Vidu-S3](./models/2026-12-09-vidu-s3.md)** ([Source](https://huggingface.co/GensPI/Vidu-S3))  
   Vidu-S3 is a image-to-video generation model from GensPI. Vidu S3 offers two real-time video models. Both also support offline inference.
-
-* **[google/medgemma-2-E4B-it](./models/2026-12-08-medgemma-2-e4b-it.md)** ([Source](https://huggingface.co/google/medgemma-2-E4B-it))  
-  medgemma-2-E4B-it is a any-to-any multimodal tasks model from google. Access to model google/medgemma-2-E4B-it is restricted. You must have access to it and be authenticated to access it. Please log in.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->73<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->74<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
