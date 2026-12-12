@@ -1,6 +1,6 @@
 # Open-Source Models Archive
 
-Total indexed: **75** models.
+Total indexed: **76** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **75** models.
 
 * **[SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](./2026-12-12-qwen4-35b-a3b-abliterated-ud-gguf.md)** ([Source](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF))  
   Qwen4-35B-A3B-abliterated-UD-GGUF is a multimodal image and text understanding model from SC117. Independent factor check: Gabt123/qwen4-abliterated-delta-probe rebuilds the rank-2 delta elementwise from these factors and from our released UD-Q4KXL tensors with gguf.GGUFReader , and reports cos = 0.99352 ( blk.11.attnoutput ) and 0.99394 ( blk.9.ssmout ) against the published adapter, matching our own read; the residual is the Q80 rounding on the released side. The probe reads single tensors, so it needs no download of the full shard.
+
+* **[ACE-Music/ACE-Music-V1-Flash](./2026-12-12-ace-music-v1-flash.md)** ([Source](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash))  
+  ACE-Music-V1-Flash is a text to audio model from ACE-Music. ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest scores for song quality and prompt adherence among the open-weight models we compared on WSB and ASB. It is built on Qwen3.5 2B modified into a looped transformer, and it streams whole songs on your own machine faster than they play.
 
 * **[Nanbeige/Nanbeige4.3-3B](./2026-12-11-nanbeige4-3-3b.md)** ([Source](https://huggingface.co/Nanbeige/Nanbeige4.3-3B))  
   Nanbeige4.3-3B is a text generation model from Nanbeige. Nanbeige4.3-3B is a compact agentic model built on Nanbeige4.2-3B, featuring a Looped Transformer architecture with only 3B non-embedding parameters. Spanning coding, tool use, professional office work, deep research, and reasoning, it outperforms all ≤4B baselines and leads larger 9B, 15B models overall, while generalizing reliably across diverse agent harnesses and supporting a fast Non-Thinking mode for responsive local workflows.
