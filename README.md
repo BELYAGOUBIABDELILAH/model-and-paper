@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-74%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-74%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-75%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](./models/2026-12-12-qwen4-35b-a3b-abliterated-ud-gguf.md)** ([Source](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF))  
+  Qwen4-35B-A3B-abliterated-UD-GGUF is a multimodal image and text understanding model from SC117. Independent factor check: Gabt123/qwen4-abliterated-delta-probe rebuilds the rank-2 delta elementwise from these factors and from our released UD-Q4KXL tensors with gguf.GGUFReader , and reports cos = 0.99352 ( blk.11.attnoutput ) and 0.99394 ( blk.9.ssmout ) against the published adapter, matching our own read; the residual is the Q80 rounding on the released side. The probe reads single tensors, so it needs no download of the full shard.
+
 * **[Nanbeige/Nanbeige4.3-3B](./models/2026-12-11-nanbeige4-3-3b.md)** ([Source](https://huggingface.co/Nanbeige/Nanbeige4.3-3B))  
   Nanbeige4.3-3B is a text generation model from Nanbeige. Nanbeige4.3-3B is a compact agentic model built on Nanbeige4.2-3B, featuring a Looped Transformer architecture with only 3B non-embedding parameters. Spanning coding, tool use, professional office work, deep research, and reasoning, it outperforms all ≤4B baselines and leads larger 9B, 15B models overall, while generalizing reliably across diverse agent harnesses and supporting a fast Non-Thinking mode for responsive local workflows.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[ideogram-ai/Ideogram-4.6-dev](./models/2026-12-10-ideogram-4-6-dev.md)** ([Source](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev))  
   Ideogram-4.6-dev is a image to image model from ideogram-ai. Access to model ideogram-ai/Ideogram-4.6-dev is restricted. You must have access to it and be authenticated to access it. Please log in.
-
-* **[GensPI/Vidu-S3](./models/2026-12-09-vidu-s3.md)** ([Source](https://huggingface.co/GensPI/Vidu-S3))  
-  Vidu-S3 is a image-to-video generation model from GensPI. Vidu S3 offers two real-time video models. Both also support offline inference.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->74<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->75<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
