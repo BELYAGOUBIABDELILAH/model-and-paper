@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **74** papers.
+Total indexed: **75** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](./2026-12-12-pyrua-coder-1-0-towards-a-real-time-open-world-robot-use-age.md)** ([Source](https://huggingface.co/papers/2612.17172))  
+  Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation.
 
 * **[Understanding and Harnessing Latent Knowledge in Large Foundation Models](./2026-12-11-understanding-and-harnessing-latent-knowledge-in-large-found.md)** ([Source](https://huggingface.co/papers/2612.17246))  
   Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions.
