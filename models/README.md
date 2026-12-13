@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **76** models.
+Total indexed: **77** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[ukisai/Swift-Qwen4-35B-A3B](./2026-12-13-swift-qwen4-35b-a3b.md)** ([Source](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B))  
+  Swift-Qwen4-35B-A3B is a multimodal image and text understanding model from ukisai. Swift Qwen4-35B-A3B is a derivative of Qwen4-35B-A3B (Copyright 2026 Alibaba Cloud) and is licensed under the Apache License 2.0.
 
 * **[SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](./2026-12-12-qwen4-35b-a3b-abliterated-ud-gguf.md)** ([Source](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF))  
   Qwen4-35B-A3B-abliterated-UD-GGUF is a multimodal image and text understanding model from SC117. Independent factor check: Gabt123/qwen4-abliterated-delta-probe rebuilds the rank-2 delta elementwise from these factors and from our released UD-Q4KXL tensors with gguf.GGUFReader , and reports cos = 0.99352 ( blk.11.attnoutput ) and 0.99394 ( blk.9.ssmout ) against the published adapter, matching our own read; the residual is the Q80 rounding on the released side. The probe reads single tensors, so it needs no download of the full shard.

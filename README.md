@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-76%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-76%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-77%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[ukisai/Swift-Qwen4-35B-A3B](./models/2026-12-13-swift-qwen4-35b-a3b.md)** ([Source](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B))  
+  Swift-Qwen4-35B-A3B is a multimodal image and text understanding model from ukisai. Swift Qwen4-35B-A3B is a derivative of Qwen4-35B-A3B (Copyright 2026 Alibaba Cloud) and is licensed under the Apache License 2.0.
+
 * **[SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](./models/2026-12-12-qwen4-35b-a3b-abliterated-ud-gguf.md)** ([Source](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF))  
   Qwen4-35B-A3B-abliterated-UD-GGUF is a multimodal image and text understanding model from SC117. Independent factor check: Gabt123/qwen4-abliterated-delta-probe rebuilds the rank-2 delta elementwise from these factors and from our released UD-Q4KXL tensors with gguf.GGUFReader , and reports cos = 0.99352 ( blk.11.attnoutput ) and 0.99394 ( blk.9.ssmout ) against the published adapter, matching our own read; the residual is the Q80 rounding on the released side. The probe reads single tensors, so it needs no download of the full shard.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[ideogram-ai/Ideogram-4.6-dev-Comfy](./models/2026-12-11-ideogram-4-6-dev-comfy.md)** ([Source](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy))  
   Ideogram-4.6-dev-Comfy is a image to image model from ideogram-ai. Access to model ideogram-ai/Ideogram-4.6-dev-Comfy is restricted. You must have access to it and be authenticated to access it. Please log in.
-
-* **[strata-engine/Qwen4-35B-A3B-Strata](./models/2026-12-10-qwen4-35b-a3b-strata.md)** ([Source](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata))  
-  Qwen4-35B-A3B-Strata is a text generation model from strata-engine. Qwen4-35B-A3B is a free, open AI model from the Qwen team at Alibaba. It has 35 billion parameters, but for each word it writes it only uses a small part of itself, about 3 billion. Strata builds on that.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->76<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->77<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
