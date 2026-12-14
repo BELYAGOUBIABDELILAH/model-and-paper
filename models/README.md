@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **78** models.
+Total indexed: **79** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](./2026-12-14-qwen4-35b-a3b-cyber-gguf.md)** ([Source](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF))  
+  Qwen4-35B-A3B-Cyber-GGUF is a multimodal image and text understanding model from sergiogmn. Standalone imatrix GGUF builds (Q3KM, IQ4XS, Q4KM, Q5KM, Q6K, Q80), 12 GB-card builds on ISTA-DASLab's GSQ-RCO (IQ2S and IQ3XXS), and a 74 MB GGUF LoRA of sergiogmn/Qwen4-35B-A3B-Cyber, built from full BF16 weights of Qwen/Qwen4-35B-A3B for authorized cybersecurity research, red-team engineering, vulnerability analysis, and CTI workflows.
 
 * **[ukisai/Swift-Qwen4-35B-A3B](./2026-12-13-swift-qwen4-35b-a3b.md)** ([Source](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B))  
   Swift-Qwen4-35B-A3B is a multimodal image and text understanding model from ukisai. Swift Qwen4-35B-A3B is a derivative of Qwen4-35B-A3B (Copyright 2026 Alibaba Cloud) and is licensed under the Apache License 2.0.
