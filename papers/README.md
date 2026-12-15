@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **81** papers.
+Total indexed: **82** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy](./2026-12-15-track-action-model-repurposing-a-3d-point-tracker-as-a-gener.md)** ([Source](https://huggingface.co/papers/2612.22942))  
+  We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming...
 
 * **[AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models](./2026-12-15-auxgeowam-auxiliary-geometry-denoising-for-world-action-mode.md)** ([Source](https://huggingface.co/papers/2612.21728))  
   World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object.
