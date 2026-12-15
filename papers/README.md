@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **80** papers.
+Total indexed: **81** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models](./2026-12-15-auxgeowam-auxiliary-geometry-denoising-for-world-action-mode.md)** ([Source](https://huggingface.co/papers/2612.21728))  
+  World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object.
 
 * **[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](./2026-12-14-lento-1-0-unlocking-real-time-generalist-robot-use-agents-vi.md)** ([Source](https://huggingface.co/papers/2612.18627))  
   Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot...
