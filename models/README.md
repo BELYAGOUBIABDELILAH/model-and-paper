@@ -1,6 +1,6 @@
 # Open-Source Models Archive
 
-Total indexed: **81** models.
+Total indexed: **82** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **81** models.
 
 * **[thinkingmachines/Inkling-2-Mini-Base](./2026-12-15-inkling-2-mini-base.md)** ([Source](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base))  
   Inkling-2-Mini-Base is a multimodal image and text understanding model from thinkingmachines. Inkling 2 Mini Base is available on the Tinker platform for LoRA fine-tuning and raw completion sampling (/v1/completions and token-level sampling via the Python SDK). See the Tinker docs and Tinker Cookbook for getting-started examples and base-model fine-tuning recipes.
+
+* **[SteelmanLabs/Dexter-1-0.8B](./2026-12-15-dexter-1-0-8b.md)** ([Source](https://huggingface.co/SteelmanLabs/Dexter-1-0.8B))  
+  Dexter-1-0.8B is a robotics model from SteelmanLabs. Dexter-1 is a Vision-Language-Action model for computer use. Give it one short instruction, such as Click the "Apply" button. It perceives the screen as video and executes the clicks, drags, scrolls and other mouse actions by directly controlling the cursor.
 
 * **[sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](./2026-12-14-qwen4-35b-a3b-cyber-gguf.md)** ([Source](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF))  
   Qwen4-35B-A3B-Cyber-GGUF is a multimodal image and text understanding model from sergiogmn. Standalone imatrix GGUF builds (Q3KM, IQ4XS, Q4KM, Q5KM, Q6K, Q80), 12 GB-card builds on ISTA-DASLab's GSQ-RCO (IQ2S and IQ3XXS), and a 74 MB GGUF LoRA of sergiogmn/Qwen4-35B-A3B-Cyber, built from full BF16 weights of Qwen/Qwen4-35B-A3B for authorized cybersecurity research, red-team engineering, vulnerability analysis, and CTI workflows.
