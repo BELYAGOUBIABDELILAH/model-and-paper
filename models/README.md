@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **80** models.
+Total indexed: **81** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[thinkingmachines/Inkling-2-Mini-Base](./2026-12-15-inkling-2-mini-base.md)** ([Source](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base))  
+  Inkling-2-Mini-Base is a multimodal image and text understanding model from thinkingmachines. Inkling 2 Mini Base is available on the Tinker platform for LoRA fine-tuning and raw completion sampling (/v1/completions and token-level sampling via the Python SDK). See the Tinker docs and Tinker Cookbook for getting-started examples and base-model fine-tuning recipes.
 
 * **[sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](./2026-12-14-qwen4-35b-a3b-cyber-gguf.md)** ([Source](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF))  
   Qwen4-35B-A3B-Cyber-GGUF is a multimodal image and text understanding model from sergiogmn. Standalone imatrix GGUF builds (Q3KM, IQ4XS, Q4KM, Q5KM, Q6K, Q80), 12 GB-card builds on ISTA-DASLab's GSQ-RCO (IQ2S and IQ3XXS), and a 74 MB GGUF LoRA of sergiogmn/Qwen4-35B-A3B-Cyber, built from full BF16 weights of Qwen/Qwen4-35B-A3B for authorized cybersecurity research, red-team engineering, vulnerability analysis, and CTI workflows.

@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-80%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-80%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-81%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[thinkingmachines/Inkling-2-Mini-Base](./models/2026-12-15-inkling-2-mini-base.md)** ([Source](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base))  
+  Inkling-2-Mini-Base is a multimodal image and text understanding model from thinkingmachines. Inkling 2 Mini Base is available on the Tinker platform for LoRA fine-tuning and raw completion sampling (/v1/completions and token-level sampling via the Python SDK). See the Tinker docs and Tinker Cookbook for getting-started examples and base-model fine-tuning recipes.
+
 * **[sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](./models/2026-12-14-qwen4-35b-a3b-cyber-gguf.md)** ([Source](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF))  
   Qwen4-35B-A3B-Cyber-GGUF is a multimodal image and text understanding model from sergiogmn. Standalone imatrix GGUF builds (Q3KM, IQ4XS, Q4KM, Q5KM, Q6K, Q80), 12 GB-card builds on ISTA-DASLab's GSQ-RCO (IQ2S and IQ3XXS), and a 74 MB GGUF LoRA of sergiogmn/Qwen4-35B-A3B-Cyber, built from full BF16 weights of Qwen/Qwen4-35B-A3B for authorized cybersecurity research, red-team engineering, vulnerability analysis, and CTI workflows.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[google/magenta-realtime-3](./models/2026-12-13-magenta-realtime-3.md)** ([Source](https://huggingface.co/google/magenta-realtime-3))  
   magenta-realtime-3 is a audio to audio model from google. Magenta RealTime 3 is an open music generation model from Google built for real-time, on-device music audio accompaniment. Like its predecessors Magenta RealTime 1 and Magenta RealTime 2, it is a
-
-* **[SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](./models/2026-12-12-qwen4-35b-a3b-abliterated-ud-gguf.md)** ([Source](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF))  
-  Qwen4-35B-A3B-abliterated-UD-GGUF is a multimodal image and text understanding model from SC117. Independent factor check: Gabt123/qwen4-abliterated-delta-probe rebuilds the rank-2 delta elementwise from these factors and from our released UD-Q4KXL tensors with gguf.GGUFReader , and reports cos = 0.99352 ( blk.11.attnoutput ) and 0.99394 ( blk.9.ssmout ) against the published adapter, matching our own read; the residual is the Q80 rounding on the released side. The probe reads single tensors, so it needs no download of the full shard.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->80<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->81<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
