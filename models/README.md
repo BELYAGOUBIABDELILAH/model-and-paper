@@ -1,6 +1,6 @@
 # Open-Source Models Archive
 
-Total indexed: **83** models.
+Total indexed: **84** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **83** models.
 
 * **[Cloudflare/clef-2](./2026-12-16-clef-2.md)** ([Source](https://huggingface.co/Cloudflare/clef-2))  
   clef-2 is a multimodal image and text understanding model from Cloudflare. Clef-2 is a multimodal decision model. It takes a state (text, JSON, images,
+
+* **[BILGEM-AI/Bilge-9B-base](./2026-12-16-bilge-9b-base.md)** ([Source](https://huggingface.co/BILGEM-AI/Bilge-9B-base))  
+  Bilge-9B-base is a text generation model from BILGEM-AI. Access to model BILGEM-AI/Bilge-9B-base is restricted. You must have access to it and be authenticated to access it. Please log in.
 
 * **[thinkingmachines/Inkling-2-Mini-Base](./2026-12-15-inkling-2-mini-base.md)** ([Source](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base))  
   Inkling-2-Mini-Base is a multimodal image and text understanding model from thinkingmachines. Inkling 2 Mini Base is available on the Tinker platform for LoRA fine-tuning and raw completion sampling (/v1/completions and token-level sampling via the Python SDK). See the Tinker docs and Tinker Cookbook for getting-started examples and base-model fine-tuning recipes.
