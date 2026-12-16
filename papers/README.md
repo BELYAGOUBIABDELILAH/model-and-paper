@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **82** papers.
+Total indexed: **83** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue](./2026-12-16-av-duplexbench-benchmarking-interaction-dynamics-in-full-dup.md)** ([Source](https://huggingface.co/papers/2612.11004))  
+  Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and preservation across assistant states and cue modalities. To address this gap, we introduce AV-DuplexBench, a unified benc...
 
 * **[Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy](./2026-12-15-track-action-model-repurposing-a-3d-point-tracker-as-a-gener.md)** ([Source](https://huggingface.co/papers/2612.22942))  
   We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming...
