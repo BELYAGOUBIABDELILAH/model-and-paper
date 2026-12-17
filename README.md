@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-84%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-85%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-86%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[LoyalAI/loyal-6gb](./models/2026-12-17-loyal-6gb.md)** ([Source](https://huggingface.co/LoyalAI/loyal-6gb))  
+  loyal-6gb is a text generation model from LoyalAI. Loyal 6GB is a 27B ternary model built for local AI: a personal assistant that runs on your own computer. Almost
+
 * **[unsloth/DeepSeek-V4.1-Flash-1214-GGUF](./models/2026-12-17-deepseek-v4-1-flash-1214-gguf.md)** ([Source](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF))  
   DeepSeek-V4.1-Flash-1214-GGUF is a multimodal image and text understanding model from unsloth. DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[thinkingmachines/Inkling-2-Mini-Base](./models/2026-12-15-inkling-2-mini-base.md)** ([Source](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base))  
   Inkling-2-Mini-Base is a multimodal image and text understanding model from thinkingmachines. Inkling 2 Mini Base is available on the Tinker platform for LoRA fine-tuning and raw completion sampling (/v1/completions and token-level sampling via the Python SDK). See the Tinker docs and Tinker Cookbook for getting-started examples and base-model fine-tuning recipes.
-
-* **[SteelmanLabs/Dexter-1-0.8B](./models/2026-12-15-dexter-1-0-8b.md)** ([Source](https://huggingface.co/SteelmanLabs/Dexter-1-0.8B))  
-  Dexter-1-0.8B is a robotics model from SteelmanLabs. Dexter-1 is a Vision-Language-Action model for computer use. Give it one short instruction, such as Click the "Apply" button. It perceives the screen as video and executes the clicks, drags, scrolls and other mouse actions by directly controlling the cursor.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->85<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->86<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
