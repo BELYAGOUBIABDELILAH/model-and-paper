@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **83** papers.
+Total indexed: **84** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](./2026-12-17-beyond-trial-and-error-a-paradigm-shift-toward-reliable-omni.md)** ([Source](https://huggingface.co/papers/2612.25958))  
+  We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine.
 
 * **[AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue](./2026-12-16-av-duplexbench-benchmarking-interaction-dynamics-in-full-dup.md)** ([Source](https://huggingface.co/papers/2612.11004))  
   Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and preservation across assistant states and cue modalities. To address this gap, we introduce AV-DuplexBench, a unified benc...
