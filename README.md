@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-83%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-84%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-85%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[unsloth/DeepSeek-V4.1-Flash-1214-GGUF](./models/2026-12-17-deepseek-v4-1-flash-1214-gguf.md)** ([Source](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF))  
+  DeepSeek-V4.1-Flash-1214-GGUF is a multimodal image and text understanding model from unsloth. DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models.
+
 * **[Cloudflare/clef-2](./models/2026-12-16-clef-2.md)** ([Source](https://huggingface.co/Cloudflare/clef-2))  
   clef-2 is a multimodal image and text understanding model from Cloudflare. Clef-2 is a multimodal decision model. It takes a state (text, JSON, images,
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[SteelmanLabs/Dexter-1-0.8B](./models/2026-12-15-dexter-1-0-8b.md)** ([Source](https://huggingface.co/SteelmanLabs/Dexter-1-0.8B))  
   Dexter-1-0.8B is a robotics model from SteelmanLabs. Dexter-1 is a Vision-Language-Action model for computer use. Give it one short instruction, such as Click the "Apply" button. It perceives the screen as video and executes the clicks, drags, scrolls and other mouse actions by directly controlling the cursor.
-
-* **[sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](./models/2026-12-14-qwen4-35b-a3b-cyber-gguf.md)** ([Source](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF))  
-  Qwen4-35B-A3B-Cyber-GGUF is a multimodal image and text understanding model from sergiogmn. Standalone imatrix GGUF builds (Q3KM, IQ4XS, Q4KM, Q5KM, Q6K, Q80), 12 GB-card builds on ISTA-DASLab's GSQ-RCO (IQ2S and IQ3XXS), and a 74 MB GGUF LoRA of sergiogmn/Qwen4-35B-A3B-Cyber, built from full BF16 weights of Qwen/Qwen4-35B-A3B for authorized cybersecurity research, red-team engineering, vulnerability analysis, and CTI workflows.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->84<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->85<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 

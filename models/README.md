@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **84** models.
+Total indexed: **85** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[unsloth/DeepSeek-V4.1-Flash-1214-GGUF](./2026-12-17-deepseek-v4-1-flash-1214-gguf.md)** ([Source](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF))  
+  DeepSeek-V4.1-Flash-1214-GGUF is a multimodal image and text understanding model from unsloth. DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models.
 
 * **[Cloudflare/clef-2](./2026-12-16-clef-2.md)** ([Source](https://huggingface.co/Cloudflare/clef-2))  
   clef-2 is a multimodal image and text understanding model from Cloudflare. Clef-2 is a multimodal decision model. It takes a state (text, JSON, images,
