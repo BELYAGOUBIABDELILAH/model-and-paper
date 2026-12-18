@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **85** papers.
+Total indexed: **86** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](./2026-12-18-worldatlas-a-unified-large-scale-benchmark-for-world-generat.md)** ([Source](https://huggingface.co/papers/2612.29238))  
+  World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned...
 
 * **[Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](./2026-12-17-beyond-trial-and-error-a-paradigm-shift-toward-reliable-omni.md)** ([Source](https://huggingface.co/papers/2612.25958))  
   We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine.
