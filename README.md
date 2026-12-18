@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-86%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-87%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-88%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -63,6 +63,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 * **[mistralai/NemoChonk-Nano-95B-A7B-Preview](./models/2026-12-18-nemochonk-nano-95b-a7b-preview.md)** ([Source](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview))  
   NemoChonk-Nano-95B-A7B-Preview is a machine learning tasks model from mistralai. Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.
 
+* **[mistralai/NemoChonk-Flash-422B-A24B-Preview](./models/2026-12-18-nemochonk-flash-422b-a24b-preview.md)** ([Source](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview))  
+  NemoChonk-Flash-422B-A24B-Preview is a multimodal image and text understanding model from mistralai. Mistral 5 Flash Preview, part of the NemoChonk family, delivers the best balance of frontier intelligence, speed, and cost for production AI workloads. It matches the frontier performance of other open-source frontier models, with particular strength in agentic and coding workloads. Its mixture-of-experts architecture packs 422.1B total parameters and 24.1B active parameters into a smaller total parameter count than comparable open-weight frontier models.
+
 * **[LoyalAI/loyal-6gb](./models/2026-12-17-loyal-6gb.md)** ([Source](https://huggingface.co/LoyalAI/loyal-6gb))  
   loyal-6gb is a text generation model from LoyalAI. Loyal 6GB is a 27B ternary model built for local AI: a personal assistant that runs on your own computer. Almost
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[Cloudflare/clef-2](./models/2026-12-16-clef-2.md)** ([Source](https://huggingface.co/Cloudflare/clef-2))  
   clef-2 is a multimodal image and text understanding model from Cloudflare. Clef-2 is a multimodal decision model. It takes a state (text, JSON, images,
-
-* **[BILGEM-AI/Bilge-9B-base](./models/2026-12-16-bilge-9b-base.md)** ([Source](https://huggingface.co/BILGEM-AI/Bilge-9B-base))  
-  Bilge-9B-base is a text generation model from BILGEM-AI. Access to model BILGEM-AI/Bilge-9B-base is restricted. You must have access to it and be authenticated to access it. Please log in.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->87<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->88<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 

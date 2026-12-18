@@ -1,6 +1,6 @@
 # Open-Source Models Archive
 
-Total indexed: **87** models.
+Total indexed: **88** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **87** models.
 
 * **[mistralai/NemoChonk-Nano-95B-A7B-Preview](./2026-12-18-nemochonk-nano-95b-a7b-preview.md)** ([Source](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview))  
   NemoChonk-Nano-95B-A7B-Preview is a machine learning tasks model from mistralai. Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.
+
+* **[mistralai/NemoChonk-Flash-422B-A24B-Preview](./2026-12-18-nemochonk-flash-422b-a24b-preview.md)** ([Source](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview))  
+  NemoChonk-Flash-422B-A24B-Preview is a multimodal image and text understanding model from mistralai. Mistral 5 Flash Preview, part of the NemoChonk family, delivers the best balance of frontier intelligence, speed, and cost for production AI workloads. It matches the frontier performance of other open-source frontier models, with particular strength in agentic and coding workloads. Its mixture-of-experts architecture packs 422.1B total parameters and 24.1B active parameters into a smaller total parameter count than comparable open-weight frontier models.
 
 * **[LoyalAI/loyal-6gb](./2026-12-17-loyal-6gb.md)** ([Source](https://huggingface.co/LoyalAI/loyal-6gb))  
   loyal-6gb is a text generation model from LoyalAI. Loyal 6GB is a 27B ternary model built for local AI: a personal assistant that runs on your own computer. Almost
