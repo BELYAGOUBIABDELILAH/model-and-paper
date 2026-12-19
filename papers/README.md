@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **87** papers.
+Total indexed: **88** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[Recurva: Explicit Recursive Self-Improvement via Nested Loops](./2026-12-19-recurva-explicit-recursive-self-improvement-via-nested-loops.md)** ([Source](https://huggingface.co/papers/2612.29132))  
+  Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, de...
 
 * **[WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](./2026-12-18-worldatlas-a-unified-large-scale-benchmark-for-world-generat.md)** ([Source](https://huggingface.co/papers/2612.29238))  
   World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned...
