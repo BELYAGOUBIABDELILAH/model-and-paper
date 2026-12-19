@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-88%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-89%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-90%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -63,6 +63,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 * **[meta-models/Muse-Glimmer-1.5-30B](./models/2026-12-19-muse-glimmer-1-5-30b.md)** ([Source](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B))  
   Muse-Glimmer-1.5-30B is a multimodal image and text understanding model from meta-models. Muse Glimmer 1.5 is a 30-billion-parameter causal language model with a dedicated perception encoder, designed for agentic workflows and coding, with an emphasis on efficient local deployment. Built on the Muse Glimmer 1.0 architecture, it delivers stronger agentic and coding capabilities, more efficient reasoning, longer context handling, and faster local inference, without increasing model size.
 
+* **[apple/FLiTo](./models/2026-12-19-flito.md)** ([Source](https://huggingface.co/apple/FLiTo))  
+  FLiTo is a image to 3d model from apple. FLiTo is a fast one-step image-to-3D model: it takes 0.2 s on B200 and 3.2 s on a MacBook with M5 Max. We design
+
 * **[mistralai/NemoChonk-Nano-95B-A7B-Preview](./models/2026-12-18-nemochonk-nano-95b-a7b-preview.md)** ([Source](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview))  
   NemoChonk-Nano-95B-A7B-Preview is a machine learning tasks model from mistralai. Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[LoyalAI/loyal-6gb](./models/2026-12-17-loyal-6gb.md)** ([Source](https://huggingface.co/LoyalAI/loyal-6gb))  
   loyal-6gb is a text generation model from LoyalAI. Loyal 6GB is a 27B ternary model built for local AI: a personal assistant that runs on your own computer. Almost
-
-* **[unsloth/DeepSeek-V4.1-Flash-1214-GGUF](./models/2026-12-17-deepseek-v4-1-flash-1214-gguf.md)** ([Source](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF))  
-  DeepSeek-V4.1-Flash-1214-GGUF is a multimodal image and text understanding model from unsloth. DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->89<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->90<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 

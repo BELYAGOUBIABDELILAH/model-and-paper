@@ -1,6 +1,6 @@
 # Open-Source Models Archive
 
-Total indexed: **89** models.
+Total indexed: **90** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **89** models.
 
 * **[meta-models/Muse-Glimmer-1.5-30B](./2026-12-19-muse-glimmer-1-5-30b.md)** ([Source](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B))  
   Muse-Glimmer-1.5-30B is a multimodal image and text understanding model from meta-models. Muse Glimmer 1.5 is a 30-billion-parameter causal language model with a dedicated perception encoder, designed for agentic workflows and coding, with an emphasis on efficient local deployment. Built on the Muse Glimmer 1.0 architecture, it delivers stronger agentic and coding capabilities, more efficient reasoning, longer context handling, and faster local inference, without increasing model size.
+
+* **[apple/FLiTo](./2026-12-19-flito.md)** ([Source](https://huggingface.co/apple/FLiTo))  
+  FLiTo is a image to 3d model from apple. FLiTo is a fast one-step image-to-3D model: it takes 0.2 s on B200 and 3.2 s on a MacBook with M5 Max. We design
 
 * **[mistralai/NemoChonk-Nano-95B-A7B-Preview](./2026-12-18-nemochonk-nano-95b-a7b-preview.md)** ([Source](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview))  
   NemoChonk-Nano-95B-A7B-Preview is a machine learning tasks model from mistralai. Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.
