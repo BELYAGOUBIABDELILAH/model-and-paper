@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **89** papers.
+Total indexed: **90** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[PEAR-Go: Learning to Use Robots Efficiently](./2026-12-20-pear-go-learning-to-use-robots-efficiently.md)** ([Source](https://huggingface.co/papers/2612.29072))  
+  Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward.
 
 * **[Recurva: Explicit Recursive Self-Improvement via Nested Loops](./2026-12-19-recurva-explicit-recursive-self-improvement-via-nested-loops.md)** ([Source](https://huggingface.co/papers/2612.29132))  
   Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, de...
