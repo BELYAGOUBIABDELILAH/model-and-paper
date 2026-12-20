@@ -1,6 +1,6 @@
 # Open-Source Models Archive
 
-Total indexed: **91** models.
+Total indexed: **92** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **91** models.
 
 * **[unsloth/Muse-Glimmer-1.5-30B-GGUF](./2026-12-20-muse-glimmer-1-5-30b-gguf.md)** ([Source](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF))  
   Muse-Glimmer-1.5-30B-GGUF is a multimodal image and text understanding model from unsloth. Unsloth Dynamic v3.1 GGUFs achieve superior accuracy for local inference.
+
+* **[OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored](./2026-12-20-deepseek-v4-1-flash-1214-uncensored.md)** ([Source](https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored))  
+  DeepSeek-V4.1-Flash-1214-Uncensored is a multimodal image and text understanding model from OpenUncensored. inference is not bit-deterministic, so that is the floor any build sits on.
 
 * **[meta-models/Muse-Glimmer-1.5-30B](./2026-12-19-muse-glimmer-1-5-30b.md)** ([Source](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B))  
   Muse-Glimmer-1.5-30B is a multimodal image and text understanding model from meta-models. Muse Glimmer 1.5 is a 30-billion-parameter causal language model with a dedicated perception encoder, designed for agentic workflows and coding, with an emphasis on efficient local deployment. Built on the Muse Glimmer 1.0 architecture, it delivers stronger agentic and coding capabilities, more efficient reasoning, longer context handling, and faster local inference, without increasing model size.

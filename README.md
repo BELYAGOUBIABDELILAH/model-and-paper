@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-90%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-91%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-92%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -63,6 +63,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 * **[unsloth/Muse-Glimmer-1.5-30B-GGUF](./models/2026-12-20-muse-glimmer-1-5-30b-gguf.md)** ([Source](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF))  
   Muse-Glimmer-1.5-30B-GGUF is a multimodal image and text understanding model from unsloth. Unsloth Dynamic v3.1 GGUFs achieve superior accuracy for local inference.
 
+* **[OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored](./models/2026-12-20-deepseek-v4-1-flash-1214-uncensored.md)** ([Source](https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored))  
+  DeepSeek-V4.1-Flash-1214-Uncensored is a multimodal image and text understanding model from OpenUncensored. inference is not bit-deterministic, so that is the floor any build sits on.
+
 * **[meta-models/Muse-Glimmer-1.5-30B](./models/2026-12-19-muse-glimmer-1-5-30b.md)** ([Source](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B))  
   Muse-Glimmer-1.5-30B is a multimodal image and text understanding model from meta-models. Muse Glimmer 1.5 is a 30-billion-parameter causal language model with a dedicated perception encoder, designed for agentic workflows and coding, with an emphasis on efficient local deployment. Built on the Muse Glimmer 1.0 architecture, it delivers stronger agentic and coding capabilities, more efficient reasoning, longer context handling, and faster local inference, without increasing model size.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[mistralai/NemoChonk-Nano-95B-A7B-Preview](./models/2026-12-18-nemochonk-nano-95b-a7b-preview.md)** ([Source](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview))  
   NemoChonk-Nano-95B-A7B-Preview is a machine learning tasks model from mistralai. Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.
-
-* **[mistralai/NemoChonk-Flash-422B-A24B-Preview](./models/2026-12-18-nemochonk-flash-422b-a24b-preview.md)** ([Source](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview))  
-  NemoChonk-Flash-422B-A24B-Preview is a multimodal image and text understanding model from mistralai. Mistral 5 Flash Preview, part of the NemoChonk family, delivers the best balance of frontier intelligence, speed, and cost for production AI workloads. It matches the frontier performance of other open-source frontier models, with particular strength in agentic and coding workloads. Its mixture-of-experts architecture packs 422.1B total parameters and 24.1B active parameters into a smaller total parameter count than comparable open-weight frontier models.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->91<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->92<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
