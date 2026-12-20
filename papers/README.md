@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **90** papers.
+Total indexed: **91** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching](./2026-12-20-stereograft-training-free-text-to-stereo-video-generation-vi.md)** ([Source](https://huggingface.co/papers/2612.29130))  
+  Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key observation is that depth estimated from intermediate video predictions stabilizes early in sampling, before fine appearance details emerge.
 
 * **[PEAR-Go: Learning to Use Robots Efficiently](./2026-12-20-pear-go-learning-to-use-robots-efficiently.md)** ([Source](https://huggingface.co/papers/2612.29072))  
   Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward.
