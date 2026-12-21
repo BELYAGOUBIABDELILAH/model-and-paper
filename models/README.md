@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **92** models.
+Total indexed: **93** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[nvidia/Nemotron-Labs-Cascade-3-30B-A3B](./2026-12-21-nemotron-labs-cascade-3-30b-a3b.md)** ([Source](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B))  
+  Nemotron-Labs-Cascade-3-30B-A3B is a text generation model from nvidia. We introduce Nemotron-Labs Cascade-3, an open 30B Mixture-of-Experts (MoE) model with 3B activated parameters that delivers best-in-class agentic coding capabilities. To get there, we massively scaled environments and data for agentic coding, building nearly 1M environments and tasks across software engineering (SWE), terminal use, front-end coding, cybersecurity, and 3D creation. Cascade-3 builds on our earlier Nemotron-Cascade and Cascade-2 work.
 
 * **[unsloth/Muse-Glimmer-1.5-30B-GGUF](./2026-12-20-muse-glimmer-1-5-30b-gguf.md)** ([Source](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF))  
   Muse-Glimmer-1.5-30B-GGUF is a multimodal image and text understanding model from unsloth. Unsloth Dynamic v3.1 GGUFs achieve superior accuracy for local inference.
