@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **92** papers.
+Total indexed: **93** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?](./2026-12-21-primepcb-can-autonomous-agents-achieve-physical-design-closu.md)** ([Source](https://huggingface.co/papers/2612.31262))  
+  While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-D packaging. To b...
 
 * **[Delta3R: Delta Memory for Streaming 3D Reconstruction](./2026-12-21-delta3r-delta-memory-for-streaming-3d-reconstruction.md)** ([Source](https://huggingface.co/papers/2612.31363))  
   Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA).
