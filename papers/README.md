@@ -1,6 +1,6 @@
 # Research Papers Archive
 
-Total indexed: **94** papers.
+Total indexed: **95** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **94** papers.
 
 * **[Self-Managing Agent Teams Achieve Collective Intelligence](./2026-12-22-self-managing-agent-teams-achieve-collective-intelligence.md)** ([Source](https://huggingface.co/papers/2612.34628))  
   Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone.
+
+* **[Ichnia: From General to Medical Deep Research](./2026-12-22-ichnia-from-general-to-medical-deep-research.md)** ([Source](https://huggingface.co/papers/2612.34550))  
+  Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research.
 
 * **[PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?](./2026-12-21-primepcb-can-autonomous-agents-achieve-physical-design-closu.md)** ([Source](https://huggingface.co/papers/2612.31262))  
   While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-D packaging. To b...
