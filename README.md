@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-93%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-94%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-95%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[Sandflow/dust-research-v1-9b](./models/2026-12-22-dust-research-v1-9b.md)** ([Source](https://huggingface.co/Sandflow/dust-research-v1-9b))  
+  dust-research-v1-9b is a multimodal image and text understanding model from Sandflow. description in their place. The reply is the program and nothing else.
+
 * **[nvidia/Nemotron-Labs-Cascade-3-30B-A3B](./models/2026-12-21-nemotron-labs-cascade-3-30b-a3b.md)** ([Source](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B))  
   Nemotron-Labs-Cascade-3-30B-A3B is a text generation model from nvidia. We introduce Nemotron-Labs Cascade-3, an open 30B Mixture-of-Experts (MoE) model with 3B activated parameters that delivers best-in-class agentic coding capabilities. To get there, we massively scaled environments and data for agentic coding, building nearly 1M environments and tasks across software engineering (SWE), terminal use, front-end coding, cybersecurity, and 3D creation. Cascade-3 builds on our earlier Nemotron-Cascade and Cascade-2 work.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored](./models/2026-12-20-deepseek-v4-1-flash-1214-uncensored.md)** ([Source](https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored))  
   DeepSeek-V4.1-Flash-1214-Uncensored is a multimodal image and text understanding model from OpenUncensored. inference is not bit-deterministic, so that is the floor any build sits on.
-
-* **[meta-models/Muse-Glimmer-1.5-30B](./models/2026-12-19-muse-glimmer-1-5-30b.md)** ([Source](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B))  
-  Muse-Glimmer-1.5-30B is a multimodal image and text understanding model from meta-models. Muse Glimmer 1.5 is a 30-billion-parameter causal language model with a dedicated perception encoder, designed for agentic workflows and coding, with an emphasis on efficient local deployment. Built on the Muse Glimmer 1.0 architecture, it delivers stronger agentic and coding capabilities, more efficient reasoning, longer context handling, and faster local inference, without increasing model size.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->94<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->95<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 

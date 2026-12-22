@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **94** models.
+Total indexed: **95** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[Sandflow/dust-research-v1-9b](./2026-12-22-dust-research-v1-9b.md)** ([Source](https://huggingface.co/Sandflow/dust-research-v1-9b))  
+  dust-research-v1-9b is a multimodal image and text understanding model from Sandflow. description in their place. The reply is the program and nothing else.
 
 * **[nvidia/Nemotron-Labs-Cascade-3-30B-A3B](./2026-12-21-nemotron-labs-cascade-3-30b-a3b.md)** ([Source](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B))  
   Nemotron-Labs-Cascade-3-30B-A3B is a text generation model from nvidia. We introduce Nemotron-Labs Cascade-3, an open 30B Mixture-of-Experts (MoE) model with 3B activated parameters that delivers best-in-class agentic coding capabilities. To get there, we massively scaled environments and data for agentic coding, building nearly 1M environments and tasks across software engineering (SWE), terminal use, front-end coding, cybersecurity, and 3D creation. Cascade-3 builds on our earlier Nemotron-Cascade and Cascade-2 work.
