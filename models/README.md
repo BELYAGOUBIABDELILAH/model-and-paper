@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **95** models.
+Total indexed: **96** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF](./2026-12-22-nemochonk-nano-95b-a7b-preview-gguf.md)** ([Source](https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF))  
+  NemoChonk-Nano-95B-A7B-Preview-GGUF is a machine learning tasks model from unsloth. Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.
 
 * **[Sandflow/dust-research-v1-9b](./2026-12-22-dust-research-v1-9b.md)** ([Source](https://huggingface.co/Sandflow/dust-research-v1-9b))  
   dust-research-v1-9b is a multimodal image and text understanding model from Sandflow. description in their place. The reply is the program and nothing else.
