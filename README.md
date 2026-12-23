@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-95%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-96%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-97%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[GeneralReasoning/Relic-Y2K-20B-Chat](./models/2026-12-23-relic-y2k-20b-chat.md)** ([Source](https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat))  
+  Relic-Y2K-20B-Chat is a text generation model from GeneralReasoning. Relic-Y2K-20B-Chat is a 20B language model with a knowledge cutoff of 31 December 1999. It was pre-trained only on text written before 1 January 2000, so the 21st century is a future it has never seen. That makes history verifiable again: a forecast or a scientific estimate made by Relic can be checked against what actually happened, without waiting decades for the answer.
+
 * **[unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF](./models/2026-12-22-nemochonk-nano-95b-a7b-preview-gguf.md)** ([Source](https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF))  
   NemoChonk-Nano-95B-A7B-Preview-GGUF is a machine learning tasks model from unsloth. Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF](./models/2026-12-21-muse-glimmer-1-5-30b-uncensored-gguf.md)** ([Source](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF))  
   Muse-Glimmer-1.5-30B-Uncensored-GGUF is a multimodal image and text understanding model from AtomicChat. An experimental GGUF edition of Meta’s Muse Glimmer 1.5 30B with a refusal-direction edit baked in. A rank-1 LoRA adapter is also provided for the standard GGUFs.
-
-* **[unsloth/Muse-Glimmer-1.5-30B-GGUF](./models/2026-12-20-muse-glimmer-1-5-30b-gguf.md)** ([Source](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF))  
-  Muse-Glimmer-1.5-30B-GGUF is a multimodal image and text understanding model from unsloth. Unsloth Dynamic v3.1 GGUFs achieve superior accuracy for local inference.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->96<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->97<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 

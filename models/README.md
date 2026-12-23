@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **96** models.
+Total indexed: **97** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[GeneralReasoning/Relic-Y2K-20B-Chat](./2026-12-23-relic-y2k-20b-chat.md)** ([Source](https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat))  
+  Relic-Y2K-20B-Chat is a text generation model from GeneralReasoning. Relic-Y2K-20B-Chat is a 20B language model with a knowledge cutoff of 31 December 1999. It was pre-trained only on text written before 1 January 2000, so the 21st century is a future it has never seen. That makes history verifiable again: a forecast or a scientific estimate made by Relic can be checked against what actually happened, without waiting decades for the answer.
 
 * **[unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF](./2026-12-22-nemochonk-nano-95b-a7b-preview-gguf.md)** ([Source](https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF))  
   NemoChonk-Nano-95B-A7B-Preview-GGUF is a machine learning tasks model from unsloth. Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.
