@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **95** papers.
+Total indexed: **96** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[WorkX: A Privacy-first and Cost-efficient AI Assistant](./2026-12-23-workx-a-privacy-first-and-cost-efficient-ai-assistant.md)** ([Source](https://huggingface.co/papers/2612.36899))  
+  As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models.
 
 * **[Self-Managing Agent Teams Achieve Collective Intelligence](./2026-12-22-self-managing-agent-teams-achieve-collective-intelligence.md)** ([Source](https://huggingface.co/papers/2612.34628))  
   Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone.
