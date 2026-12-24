@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **98** models.
+Total indexed: **99** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[zai-org/GLM-5.4](./2026-12-24-glm-5-4.md)** ([Source](https://huggingface.co/zai-org/GLM-5.4))  
+  GLM-5.4 is a text generation model from zai-org. Check out the GLM-5.4 blog and GLM-5 Technical report .
 
 * **[GeneralReasoning/Relic-Y2K-20B-Chat](./2026-12-23-relic-y2k-20b-chat.md)** ([Source](https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat))  
   Relic-Y2K-20B-Chat is a text generation model from GeneralReasoning. Relic-Y2K-20B-Chat is a 20B language model with a knowledge cutoff of 31 December 1999. It was pre-trained only on text written before 1 January 2000, so the 21st century is a future it has never seen. That makes history verifiable again: a forecast or a scientific estimate made by Relic can be checked against what actually happened, without waiting decades for the answer.

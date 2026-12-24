@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-97%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-98%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-99%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[zai-org/GLM-5.4](./models/2026-12-24-glm-5-4.md)** ([Source](https://huggingface.co/zai-org/GLM-5.4))  
+  GLM-5.4 is a text generation model from zai-org. Check out the GLM-5.4 blog and GLM-5 Technical report .
+
 * **[GeneralReasoning/Relic-Y2K-20B-Chat](./models/2026-12-23-relic-y2k-20b-chat.md)** ([Source](https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat))  
   Relic-Y2K-20B-Chat is a text generation model from GeneralReasoning. Relic-Y2K-20B-Chat is a 20B language model with a knowledge cutoff of 31 December 1999. It was pre-trained only on text written before 1 January 2000, so the 21st century is a future it has never seen. That makes history verifiable again: a forecast or a scientific estimate made by Relic can be checked against what actually happened, without waiting decades for the answer.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[Sandflow/dust-research-v1-9b](./models/2026-12-22-dust-research-v1-9b.md)** ([Source](https://huggingface.co/Sandflow/dust-research-v1-9b))  
   dust-research-v1-9b is a multimodal image and text understanding model from Sandflow. description in their place. The reply is the program and nothing else.
-
-* **[nvidia/Nemotron-Labs-Cascade-3-30B-A3B](./models/2026-12-21-nemotron-labs-cascade-3-30b-a3b.md)** ([Source](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B))  
-  Nemotron-Labs-Cascade-3-30B-A3B is a text generation model from nvidia. We introduce Nemotron-Labs Cascade-3, an open 30B Mixture-of-Experts (MoE) model with 3B activated parameters that delivers best-in-class agentic coding capabilities. To get there, we massively scaled environments and data for agentic coding, building nearly 1M environments and tasks across software engineering (SWE), terminal use, front-end coding, cybersecurity, and 3D creation. Cascade-3 builds on our earlier Nemotron-Cascade and Cascade-2 work.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->98<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->99<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
