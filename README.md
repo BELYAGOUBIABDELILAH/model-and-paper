@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-98%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-99%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-100%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[jesdga/Mistral-5-Nano-Basalt](./models/2026-12-24-mistral-5-nano-basalt.md)** ([Source](https://huggingface.co/jesdga/Mistral-5-Nano-Basalt))  
+  Mistral-5-Nano-Basalt is a machine learning tasks model from jesdga. The routed experts are the release's own MXFP4 bits, packed unchanged; everything else is rounded at most once, from BF16.
+
 * **[zai-org/GLM-5.4](./models/2026-12-24-glm-5-4.md)** ([Source](https://huggingface.co/zai-org/GLM-5.4))  
   GLM-5.4 is a text generation model from zai-org. Check out the GLM-5.4 blog and GLM-5 Technical report .
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF](./models/2026-12-22-nemochonk-nano-95b-a7b-preview-gguf.md)** ([Source](https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF))  
   NemoChonk-Nano-95B-A7B-Preview-GGUF is a machine learning tasks model from unsloth. Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.
-
-* **[Sandflow/dust-research-v1-9b](./models/2026-12-22-dust-research-v1-9b.md)** ([Source](https://huggingface.co/Sandflow/dust-research-v1-9b))  
-  dust-research-v1-9b is a multimodal image and text understanding model from Sandflow. description in their place. The reply is the program and nothing else.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->99<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->100<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
