@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **97** papers.
+Total indexed: **98** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence](./2026-12-24-agent-venus-advancing-the-capability-safety-frontier-in-effi.md)** ([Source](https://huggingface.co/papers/2612.39625))  
+  As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety.
 
 * **[WorkX: A Privacy-first and Cost-efficient AI Assistant](./2026-12-23-workx-a-privacy-first-and-cost-efficient-ai-assistant.md)** ([Source](https://huggingface.co/papers/2612.36899))  
   As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models.
