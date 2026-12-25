@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **99** papers.
+Total indexed: **100** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](./2026-12-25-3dgameagentbench-evaluating-coding-agents-under-changing-gam.md)** ([Source](https://huggingface.co/papers/2612.41291))  
+  Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature.
 
 * **[Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training](./2026-12-24-did-your-llm-really-forget-measuring-factual-recall-during-l.md)** ([Source](https://huggingface.co/papers/2612.38888))  
   Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints.
