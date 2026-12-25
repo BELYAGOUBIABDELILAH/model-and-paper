@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **100** papers.
+Total indexed: **101** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](./2026-12-25-rsi-galaxy-evolve-scale-and-internalize-harness-for-general.md)** ([Source](https://huggingface.co/papers/2612.41368))  
+  Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Too...
 
 * **[3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](./2026-12-25-3dgameagentbench-evaluating-coding-agents-under-changing-gam.md)** ([Source](https://huggingface.co/papers/2612.41291))  
   Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature.
