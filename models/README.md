@@ -1,6 +1,6 @@
 # Open-Source Models Archive
 
-Total indexed: **103** models.
+Total indexed: **104** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **103** models.
 
 * **[nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF](./2026-12-26-nvidia-nemotron-labs-dory2-0-4b-gguf.md)** ([Source](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF))  
   NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a text generation model from nvidia. NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a BF16 GGUF export of NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 for llama.cpp.
+
+* **[inclusionAI/Ling-3.3-flash](./2026-12-26-ling-3-3-flash.md)** ([Source](https://huggingface.co/inclusionAI/Ling-3.3-flash))  
+  Ling-3.3-flash is a multimodal image and text understanding model from inclusionAI. The public training-content summary identifying Ling-3.3-flash is available below. Please refer to the document for its covered model versions, training-content scope, summary version, and update date.
 
 * **[FermionResearch/Neutrino-2](./2026-12-25-neutrino-2.md)** ([Source](https://huggingface.co/FermionResearch/Neutrino-2))  
   Neutrino-2 is a text generation model from FermionResearch. Neutrino-2 is a 26.4-billion-parameter reasoning model with a looped architecture, compressed 10.87× by Fermion Research to 4.80 GB. It keeps 98.8% of the official release's accuracy across nine benchmarks (86.97% vs 88.01%) and matches or beats it on 4 of 9. Neutrino-2 is built on Inkling-2-Mini by Thinking Machines Lab.

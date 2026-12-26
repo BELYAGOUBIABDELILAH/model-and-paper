@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-102%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-103%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-104%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -63,6 +63,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 * **[nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF](./models/2026-12-26-nvidia-nemotron-labs-dory2-0-4b-gguf.md)** ([Source](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF))  
   NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a text generation model from nvidia. NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a BF16 GGUF export of NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 for llama.cpp.
 
+* **[inclusionAI/Ling-3.3-flash](./models/2026-12-26-ling-3-3-flash.md)** ([Source](https://huggingface.co/inclusionAI/Ling-3.3-flash))  
+  Ling-3.3-flash is a multimodal image and text understanding model from inclusionAI. The public training-content summary identifying Ling-3.3-flash is available below. Please refer to the document for its covered model versions, training-content scope, summary version, and update date.
+
 * **[FermionResearch/Neutrino-2](./models/2026-12-25-neutrino-2.md)** ([Source](https://huggingface.co/FermionResearch/Neutrino-2))  
   Neutrino-2 is a text generation model from FermionResearch. Neutrino-2 is a 26.4-billion-parameter reasoning model with a looped architecture, compressed 10.87× by Fermion Research to 4.80 GB. It keeps 98.8% of the official release's accuracy across nine benchmarks (86.97% vs 88.01%) and matches or beats it on 4 of 9. Neutrino-2 is built on Inkling-2-Mini by Thinking Machines Lab.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[jesdga/Mistral-5-Nano-Basalt](./models/2026-12-24-mistral-5-nano-basalt.md)** ([Source](https://huggingface.co/jesdga/Mistral-5-Nano-Basalt))  
   Mistral-5-Nano-Basalt is a machine learning tasks model from jesdga. The routed experts are the release's own MXFP4 bits, packed unchanged; everything else is rounded at most once, from BF16.
-
-* **[zai-org/GLM-5.4](./models/2026-12-24-glm-5-4.md)** ([Source](https://huggingface.co/zai-org/GLM-5.4))  
-  GLM-5.4 is a text generation model from zai-org. Check out the GLM-5.4 blog and GLM-5 Technical report .
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->103<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->104<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
