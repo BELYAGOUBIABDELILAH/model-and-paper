@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **101** papers.
+Total indexed: **102** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[RSIBench: Can AI Agents Improve Their Own Harnesses?](./2026-12-26-rsibench-can-ai-agents-improve-their-own-harnesses.md)** ([Source](https://huggingface.co/papers/2612.41450))  
+  Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses?
 
 * **[RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](./2026-12-25-rsi-galaxy-evolve-scale-and-internalize-harness-for-general.md)** ([Source](https://huggingface.co/papers/2612.41368))  
   Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Too...
