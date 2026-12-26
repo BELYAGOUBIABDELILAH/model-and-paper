@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-101%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-102%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-103%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF](./models/2026-12-26-nvidia-nemotron-labs-dory2-0-4b-gguf.md)** ([Source](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF))  
+  NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a text generation model from nvidia. NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a BF16 GGUF export of NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 for llama.cpp.
+
 * **[FermionResearch/Neutrino-2](./models/2026-12-25-neutrino-2.md)** ([Source](https://huggingface.co/FermionResearch/Neutrino-2))  
   Neutrino-2 is a text generation model from FermionResearch. Neutrino-2 is a 26.4-billion-parameter reasoning model with a looped architecture, compressed 10.87× by Fermion Research to 4.80 GB. It keeps 98.8% of the official release's accuracy across nine benchmarks (86.97% vs 88.01%) and matches or beats it on 4 of 9. Neutrino-2 is built on Inkling-2-Mini by Thinking Machines Lab.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[zai-org/GLM-5.4](./models/2026-12-24-glm-5-4.md)** ([Source](https://huggingface.co/zai-org/GLM-5.4))  
   GLM-5.4 is a text generation model from zai-org. Check out the GLM-5.4 blog and GLM-5 Technical report .
-
-* **[GeneralReasoning/Relic-Y2K-20B-Chat](./models/2026-12-23-relic-y2k-20b-chat.md)** ([Source](https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat))  
-  Relic-Y2K-20B-Chat is a text generation model from GeneralReasoning. Relic-Y2K-20B-Chat is a 20B language model with a knowledge cutoff of 31 December 1999. It was pre-trained only on text written before 1 January 2000, so the 21st century is a future it has never seen. That makes history verifiable again: a forecast or a scientific estimate made by Relic can be checked against what actually happened, without waiting decades for the answer.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->102<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->103<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 

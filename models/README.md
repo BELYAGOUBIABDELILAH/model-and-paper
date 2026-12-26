@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **102** models.
+Total indexed: **103** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF](./2026-12-26-nvidia-nemotron-labs-dory2-0-4b-gguf.md)** ([Source](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF))  
+  NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a text generation model from nvidia. NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a BF16 GGUF export of NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 for llama.cpp.
 
 * **[FermionResearch/Neutrino-2](./2026-12-25-neutrino-2.md)** ([Source](https://huggingface.co/FermionResearch/Neutrino-2))  
   Neutrino-2 is a text generation model from FermionResearch. Neutrino-2 is a 26.4-billion-parameter reasoning model with a looped architecture, compressed 10.87× by Fermion Research to 4.80 GB. It keeps 98.8% of the official release's accuracy across nine benchmarks (86.97% vs 88.01%) and matches or beats it on 4 of 9. Neutrino-2 is built on Inkling-2-Mini by Thinking Machines Lab.
