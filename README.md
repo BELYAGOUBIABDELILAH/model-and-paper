@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-103%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-104%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-105%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[neuphonic/neutts-mini-1](./models/2026-12-27-neutts-mini-1.md)** ([Source](https://huggingface.co/neuphonic/neutts-mini-1))  
+  neutts-mini-1 is a speech synthesis model from neuphonic. Access to model neuphonic/neutts-mini-1 is restricted. You must have access to it and be authenticated to access it. Please log in.
+
 * **[nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF](./models/2026-12-26-nvidia-nemotron-labs-dory2-0-4b-gguf.md)** ([Source](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF))  
   NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a text generation model from nvidia. NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a BF16 GGUF export of NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 for llama.cpp.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[tencent/Hy4.1-flash](./models/2026-12-25-hy4-1-flash.md)** ([Source](https://huggingface.co/tencent/Hy4.1-flash))  
   Hy4.1-flash is a multimodal image and text understanding model from tencent. Hy4.1 flash is our most cost-effective Hy model to date, featuring 220B total parameters (including 64B Engram parameters) with just 12B active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1M tokens.
-
-* **[jesdga/Mistral-5-Nano-Basalt](./models/2026-12-24-mistral-5-nano-basalt.md)** ([Source](https://huggingface.co/jesdga/Mistral-5-Nano-Basalt))  
-  Mistral-5-Nano-Basalt is a machine learning tasks model from jesdga. The routed experts are the release's own MXFP4 bits, packed unchanged; everything else is rounded at most once, from BF16.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->104<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->105<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 

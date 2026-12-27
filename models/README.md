@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **104** models.
+Total indexed: **105** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[neuphonic/neutts-mini-1](./2026-12-27-neutts-mini-1.md)** ([Source](https://huggingface.co/neuphonic/neutts-mini-1))  
+  neutts-mini-1 is a speech synthesis model from neuphonic. Access to model neuphonic/neutts-mini-1 is restricted. You must have access to it and be authenticated to access it. Please log in.
 
 * **[nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF](./2026-12-26-nvidia-nemotron-labs-dory2-0-4b-gguf.md)** ([Source](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF))  
   NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a text generation model from nvidia. NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a BF16 GGUF export of NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 for llama.cpp.
