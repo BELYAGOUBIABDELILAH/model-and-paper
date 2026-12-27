@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **103** papers.
+Total indexed: **104** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[MoRA-World: A World Robots Can Practice In](./2026-12-27-mora-world-a-world-robots-can-practice-in.md)** ([Source](https://huggingface.co/papers/2612.40964))  
+  Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes.
 
 * **[RSIBench: Can AI Agents Improve Their Own Harnesses?](./2026-12-26-rsibench-can-ai-agents-improve-their-own-harnesses.md)** ([Source](https://huggingface.co/papers/2612.41450))  
   Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses?
