@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-104%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-105%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-106%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[TelegramMessenger/TinyASR](./models/2026-12-27-tinyasr.md)** ([Source](https://huggingface.co/TelegramMessenger/TinyASR))  
+  TinyASR is a speech recognition model from TelegramMessenger. tinyasr is a lightweight speech recognition library and collection of quantized INT4 models (with corresponding float32 checkpoints) bringing competitive, multilingual ASR accuracy at a tiny download size (~30, 38 MiB per model) for 75 languages to every device, mobile, desktop, and browser (WebAssembly).
+
 * **[neuphonic/neutts-mini-1](./models/2026-12-27-neutts-mini-1.md)** ([Source](https://huggingface.co/neuphonic/neutts-mini-1))  
   neutts-mini-1 is a speech synthesis model from neuphonic. Access to model neuphonic/neutts-mini-1 is restricted. You must have access to it and be authenticated to access it. Please log in.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[FermionResearch/Neutrino-2](./models/2026-12-25-neutrino-2.md)** ([Source](https://huggingface.co/FermionResearch/Neutrino-2))  
   Neutrino-2 is a text generation model from FermionResearch. Neutrino-2 is a 26.4-billion-parameter reasoning model with a looped architecture, compressed 10.87× by Fermion Research to 4.80 GB. It keeps 98.8% of the official release's accuracy across nine benchmarks (86.97% vs 88.01%) and matches or beats it on 4 of 9. Neutrino-2 is built on Inkling-2-Mini by Thinking Machines Lab.
-
-* **[tencent/Hy4.1-flash](./models/2026-12-25-hy4-1-flash.md)** ([Source](https://huggingface.co/tencent/Hy4.1-flash))  
-  Hy4.1-flash is a multimodal image and text understanding model from tencent. Hy4.1 flash is our most cost-effective Hy model to date, featuring 220B total parameters (including 64B Engram parameters) with just 12B active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1M tokens.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->105<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->106<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 

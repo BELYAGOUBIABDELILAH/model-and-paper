@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **105** models.
+Total indexed: **106** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[TelegramMessenger/TinyASR](./2026-12-27-tinyasr.md)** ([Source](https://huggingface.co/TelegramMessenger/TinyASR))  
+  TinyASR is a speech recognition model from TelegramMessenger. tinyasr is a lightweight speech recognition library and collection of quantized INT4 models (with corresponding float32 checkpoints) bringing competitive, multilingual ASR accuracy at a tiny download size (~30, 38 MiB per model) for 75 languages to every device, mobile, desktop, and browser (WebAssembly).
 
 * **[neuphonic/neutts-mini-1](./2026-12-27-neutts-mini-1.md)** ([Source](https://huggingface.co/neuphonic/neutts-mini-1))  
   neutts-mini-1 is a speech synthesis model from neuphonic. Access to model neuphonic/neutts-mini-1 is restricted. You must have access to it and be authenticated to access it. Please log in.
