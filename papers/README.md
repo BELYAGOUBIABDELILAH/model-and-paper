@@ -1,6 +1,6 @@
 # Research Papers Archive
 
-Total indexed: **106** papers.
+Total indexed: **107** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **106** papers.
 
 * **[One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](./2026-12-28-one-native-mllm-to-unify-streaming-spatial-reasoning-and-rec.md)** ([Source](https://huggingface.co/papers/2612.41456))  
   Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction.
+
+* **[NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale](./2026-12-28-numericbridge-mitigating-numerical-discrepancies-in-existing.md)** ([Source](https://huggingface.co/papers/2612.41334))  
+  Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline.
 
 * **[WAM Beats VLA on Most Tasks in a Controlled Comparison](./2026-12-27-wam-beats-vla-on-most-tasks-in-a-controlled-comparison.md)** ([Source](https://huggingface.co/papers/2612.41454))  
   Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the...
