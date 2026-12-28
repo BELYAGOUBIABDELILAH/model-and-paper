@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **106** models.
+Total indexed: **107** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF](./2026-12-28-nemochonk-nano-95b-a7b-preview-gsq-rco-gguf.md)** ([Source](https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF))  
+  NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF is a multimodal image and text understanding model from ISTA-DASLab. These quantized weights are a derivative of NemoChonk-Nano-95B-A7B-Preview (Copyright notice: 2026 - Mistral) and are distributed under the same Mistral 5 Ecosystem Open-Weight License, a modified MIT license. It requires a separate commercial license from Mistral for Model-as-a-Service businesses and for companies whose revenue, together with their affiliates, exceeds 1 billion US dollars over any 12 consecutive months; see the license text for the exact conditions. The GSQ-RCO tooling is released by the Deep A...
 
 * **[TelegramMessenger/TinyASR](./2026-12-27-tinyasr.md)** ([Source](https://huggingface.co/TelegramMessenger/TinyASR))  
   TinyASR is a speech recognition model from TelegramMessenger. tinyasr is a lightweight speech recognition library and collection of quantized INT4 models (with corresponding float32 checkpoints) bringing competitive, multilingual ASR accuracy at a tiny download size (~30, 38 MiB per model) for 75 languages to every device, mobile, desktop, and browser (WebAssembly).
