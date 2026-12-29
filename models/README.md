@@ -1,6 +1,6 @@
 # Open-Source Models Archive
 
-Total indexed: **108** models.
+Total indexed: **109** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **108** models.
 
 * **[sand-ai/MAGI-2](./2026-12-29-magi-2.md)** ([Source](https://huggingface.co/sand-ai/MAGI-2))  
   MAGI-2 is a text-to-video generation model from sand-ai. MAGI-2 is an audio-video generation model with 482B parameters, about 27B of them active per token. It generates a
+
+* **[ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF](./2026-12-29-deepseek-v4-1-flash-1214-gsq-rco-gguf.md)** ([Source](https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF))  
+  DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF is a multimodal image and text understanding model from ISTA-DASLab. Each build is a backbone GGUF in five shards, named after its quantization identifier: DeepSeek-V4.1-Flash-1214-GSQ-RCO- -0000i-of-00005.gguf, i = 1 to 5. Shard 1 holds the metadata only, shards 2 to 5 the transformer weights, 551.9B parameters. The bpw is the average bit-width over these without the token embedding (551.2B weights), which is what the search controls.
 
 * **[ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF](./2026-12-28-nemochonk-nano-95b-a7b-preview-gsq-rco-gguf.md)** ([Source](https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF))  
   NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF is a multimodal image and text understanding model from ISTA-DASLab. These quantized weights are a derivative of NemoChonk-Nano-95B-A7B-Preview (Copyright notice: 2026 - Mistral) and are distributed under the same Mistral 5 Ecosystem Open-Weight License, a modified MIT license. It requires a separate commercial license from Mistral for Model-as-a-Service businesses and for companies whose revenue, together with their affiliates, exceeds 1 billion US dollars over any 12 consecutive months; see the license text for the exact conditions. The GSQ-RCO tooling is released by the Deep A...
