@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **109** models.
+Total indexed: **110** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[openbmb/MiniCPM-o-5_5](./2026-12-30-minicpm-o-5-5.md)** ([Source](https://huggingface.co/openbmb/MiniCPM-o-5_5))  
+  MiniCPM-o-5_5 is a any-to-any multimodal tasks model from openbmb. MiniCPM-o 5.5 is the world's first native full-duplex omni-modal agent model. Built on a 35B-A3B MoE architecture, it extends real-time full-duplex interaction from conversation to autonomous tool use, continuously processing live video and audio streams while concurrently speaking, reasoning, and executing actions.
 
 * **[sand-ai/MAGI-2](./2026-12-29-magi-2.md)** ([Source](https://huggingface.co/sand-ai/MAGI-2))  
   MAGI-2 is a text-to-video generation model from sand-ai. MAGI-2 is an audio-video generation model with 482B parameters, about 27B of them active per token. It generates a
