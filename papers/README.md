@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **112** papers.
+Total indexed: **113** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[SkyCUA: Towards Real-Time Computer-Use Agents](./2026-12-31-skycua-towards-real-time-computer-use-agents.md)** ([Source](https://huggingface.co/papers/2612.48821))  
+  Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone.
 
 * **[Omni Agents' Last Exam](./2026-12-31-omni-agents-last-exam.md)** ([Source](https://huggingface.co/papers/2612.48994))  
   While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce O...
