@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-111%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-110%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-111%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[facebook/stem-fission](./models/2026-12-31-stem-fission.md)** ([Source](https://huggingface.co/facebook/stem-fission))  
+  stem-fission is a audio to audio model from facebook. Stem Fission is a music source separation model. It takes a song and splits it into vocals, bass, drums, and other instruments. At the time of release, it's state-of-the-art, providing extremely high quality results.
+
 * **[openbmb/MiniCPM-o-5_5](./models/2026-12-30-minicpm-o-5-5.md)** ([Source](https://huggingface.co/openbmb/MiniCPM-o-5_5))  
   MiniCPM-o-5_5 is a any-to-any multimodal tasks model from openbmb. MiniCPM-o 5.5 is the world's first native full-duplex omni-modal agent model. Built on a 35B-A3B MoE architecture, it extends real-time full-duplex interaction from conversation to autonomous tool use, continuously processing live video and audio streams while concurrently speaking, reasoning, and executing actions.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF](./models/2026-12-28-nemochonk-nano-95b-a7b-preview-gsq-rco-gguf.md)** ([Source](https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF))  
   NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF is a multimodal image and text understanding model from ISTA-DASLab. These quantized weights are a derivative of NemoChonk-Nano-95B-A7B-Preview (Copyright notice: 2026 - Mistral) and are distributed under the same Mistral 5 Ecosystem Open-Weight License, a modified MIT license. It requires a separate commercial license from Mistral for Model-as-a-Service businesses and for companies whose revenue, together with their affiliates, exceeds 1 billion US dollars over any 12 consecutive months; see the license text for the exact conditions. The GSQ-RCO tooling is released by the Deep A...
-
-* **[TelegramMessenger/TinyASR](./models/2026-12-27-tinyasr.md)** ([Source](https://huggingface.co/TelegramMessenger/TinyASR))  
-  TinyASR is a speech recognition model from TelegramMessenger. tinyasr is a lightweight speech recognition library and collection of quantized INT4 models (with corresponding float32 checkpoints) bringing competitive, multilingual ASR accuracy at a tiny download size (~30, 38 MiB per model) for 75 languages to every device, mobile, desktop, and browser (WebAssembly).
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->110<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->111<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
