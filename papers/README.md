@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **113** papers.
+Total indexed: **114** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](./2027-01-01-dreamone-video-only-dreaming-enables-self-improving-unified.md)** ([Source](https://huggingface.co/papers/2612.51192))  
+  We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without...
 
 * **[SkyCUA: Towards Real-Time Computer-Use Agents](./2026-12-31-skycua-towards-real-time-computer-use-agents.md)** ([Source](https://huggingface.co/papers/2612.48821))  
   Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone.
