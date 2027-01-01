@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **114** papers.
+Total indexed: **115** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers](./2027-01-01-it-takes-two-learning-from-replayed-robot-failures-via-proac.md)** ([Source](https://huggingface.co/papers/2612.51119))  
+  A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error.
 
 * **[DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](./2027-01-01-dreamone-video-only-dreaming-enables-self-improving-unified.md)** ([Source](https://huggingface.co/papers/2612.51192))  
   We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without...
