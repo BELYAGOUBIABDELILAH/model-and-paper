@@ -1,6 +1,6 @@
 # Open-Source Models Archive
 
-Total indexed: **112** models.
+Total indexed: **113** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
@@ -8,6 +8,9 @@ Total indexed: **112** models.
 
 * **[riverai-org/River-1-Base](./2027-01-01-river-1-base.md)** ([Source](https://huggingface.co/riverai-org/River-1-Base))  
   River-1-Base is a text generation model from riverai-org. River-1 Base is a 2.66T-parameter (52.8B active per token, 50.4× sparsity), native 1M-context pretrained Mixture-of-Experts foundation model trained on 15.42T tokens.
+
+* **[Agnes-AI/Agnes-3.1-Flash](./2027-01-01-agnes-3-1-flash.md)** ([Source](https://huggingface.co/Agnes-AI/Agnes-3.1-Flash))  
+  Agnes-3.1-Flash is a multimodal image and text understanding model from Agnes-AI. Scores are percentages, except the AA-Omniscience net score, which is a signed score (accuracy − hallucination rate); higher is better. The figure shows one decimal place, the table keeps the precision of each source. Bold marks the highest reported value in each row; "Rank" is the position of Agnes 3.1 Flash among the models with a reported score.
 
 * **[facebook/stem-fission](./2026-12-31-stem-fission.md)** ([Source](https://huggingface.co/facebook/stem-fission))  
   stem-fission is a audio to audio model from facebook. Stem Fission is a music source separation model. It takes a song and splits it into vocals, bass, drums, and other instruments. At the time of release, it's state-of-the-art, providing extremely high quality results.

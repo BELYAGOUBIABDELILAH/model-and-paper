@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-114%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-112%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-113%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -63,6 +63,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 * **[riverai-org/River-1-Base](./models/2027-01-01-river-1-base.md)** ([Source](https://huggingface.co/riverai-org/River-1-Base))  
   River-1-Base is a text generation model from riverai-org. River-1 Base is a 2.66T-parameter (52.8B active per token, 50.4× sparsity), native 1M-context pretrained Mixture-of-Experts foundation model trained on 15.42T tokens.
 
+* **[Agnes-AI/Agnes-3.1-Flash](./models/2027-01-01-agnes-3-1-flash.md)** ([Source](https://huggingface.co/Agnes-AI/Agnes-3.1-Flash))  
+  Agnes-3.1-Flash is a multimodal image and text understanding model from Agnes-AI. Scores are percentages, except the AA-Omniscience net score, which is a signed score (accuracy − hallucination rate); higher is better. The figure shows one decimal place, the table keeps the precision of each source. Bold marks the highest reported value in each row; "Rank" is the position of Agnes 3.1 Flash among the models with a reported score.
+
 * **[facebook/stem-fission](./models/2026-12-31-stem-fission.md)** ([Source](https://huggingface.co/facebook/stem-fission))  
   stem-fission is a audio to audio model from facebook. Stem Fission is a music source separation model. It takes a song and splits it into vocals, bass, drums, and other instruments. At the time of release, it's state-of-the-art, providing extremely high quality results.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[sand-ai/MAGI-2](./models/2026-12-29-magi-2.md)** ([Source](https://huggingface.co/sand-ai/MAGI-2))  
   MAGI-2 is a text-to-video generation model from sand-ai. MAGI-2 is an audio-video generation model with 482B parameters, about 27B of them active per token. It generates a
-
-* **[ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF](./models/2026-12-29-deepseek-v4-1-flash-1214-gsq-rco-gguf.md)** ([Source](https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF))  
-  DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF is a multimodal image and text understanding model from ISTA-DASLab. Each build is a backbone GGUF in five shards, named after its quantization identifier: DeepSeek-V4.1-Flash-1214-GSQ-RCO- -0000i-of-00005.gguf, i = 1 to 5. Shard 1 holds the metadata only, shards 2 to 5 the transformer weights, 551.9B parameters. The bpw is the average bit-width over these without the token embedding (551.2B weights), which is what the search controls.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->112<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->113<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 
