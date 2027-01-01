@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **111** models.
+Total indexed: **112** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[riverai-org/River-1-Base](./2027-01-01-river-1-base.md)** ([Source](https://huggingface.co/riverai-org/River-1-Base))  
+  River-1-Base is a text generation model from riverai-org. River-1 Base is a 2.66T-parameter (52.8B active per token, 50.4× sparsity), native 1M-context pretrained Mixture-of-Experts foundation model trained on 15.42T tokens.
 
 * **[facebook/stem-fission](./2026-12-31-stem-fission.md)** ([Source](https://huggingface.co/facebook/stem-fission))  
   stem-fission is a audio to audio model from facebook. Stem Fission is a music source separation model. It takes a song and splits it into vocals, bass, drums, and other instruments. At the time of release, it's state-of-the-art, providing extremely high quality results.
