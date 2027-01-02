@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **116** papers.
+Total indexed: **117** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks](./2027-01-02-arm-fat-adaptive-vertex-mixup-federated-adversarial-training.md)** ([Source](https://huggingface.co/papers/2612.51060))  
+  The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT).
 
 * **[ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design](./2027-01-02-abforge-advancing-experimental-reasoning-in-llms-from-verifi.md)** ([Source](https://huggingface.co/papers/2612.49973))  
   Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both.
