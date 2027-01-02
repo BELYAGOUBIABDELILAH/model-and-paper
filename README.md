@@ -5,7 +5,7 @@
 <!-- COUNTERS:START -->
 <p align="center">
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/papers/README.md"><img src="https://img.shields.io/badge/Papers-116%20Indexed-2563eb?style=flat-square" alt="Papers Count"></a>
-  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-114%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
+  <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md"><img src="https://img.shields.io/badge/Models-115%20Indexed-16a34a?style=flat-square" alt="Models Count"></a>
   <a href="https://axiomrepo.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Axiom%20Repo-ff6719?style=flat-square&logo=substack" alt="Axiom Repo Newsletter"></a>
   <a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License"></a>
 </p>
@@ -60,6 +60,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 ## Latest Open-Source Models
 
 <!-- MODELS:START -->
+* **[pewdsiepie/Ajax-9B](./models/2027-01-02-ajax-9b.md)** ([Source](https://huggingface.co/pewdsiepie/Ajax-9B))  
+  Ajax-9B is a multimodal image and text understanding model from pewdsiepie. A small but strong model. Ajax is a fine-tuned Qwen 3.5 9B, trained to be better at searching the web and agent tasks, specifically for and best run via Odysseus.
+
 * **[pewdsiepie/Ajax-9B-GGUF](./models/2027-01-02-ajax-9b-gguf.md)** ([Source](https://huggingface.co/pewdsiepie/Ajax-9B-GGUF))  
   Ajax-9B-GGUF is a machine learning tasks model from pewdsiepie. The 32-bit file Hugging Face lists is the adapter, not a 32-bit model.
 
@@ -71,12 +74,9 @@ Weekly coverage of open-source AI models and machine learning research papers.
 
 * **[facebook/stem-fission](./models/2026-12-31-stem-fission.md)** ([Source](https://huggingface.co/facebook/stem-fission))  
   stem-fission is a audio to audio model from facebook. Stem Fission is a music source separation model. It takes a song and splits it into vocals, bass, drums, and other instruments. At the time of release, it's state-of-the-art, providing extremely high quality results.
-
-* **[openbmb/MiniCPM-o-5_5](./models/2026-12-30-minicpm-o-5-5.md)** ([Source](https://huggingface.co/openbmb/MiniCPM-o-5_5))  
-  MiniCPM-o-5_5 is a any-to-any multimodal tasks model from openbmb. MiniCPM-o 5.5 is the world's first native full-duplex omni-modal agent model. Built on a 35B-A3B MoE architecture, it extends real-time full-duplex interaction from conversation to autonomous tool use, continuously processing live video and audio streams while concurrently speaking, reasoning, and executing actions.
 <!-- MODELS:END -->
 
-<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->114<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
+<p><a href="https://github.com/BELYAGOUBIABDELILAH/model-and-paper/blob/main/models/README.md">View all <!-- MODELS_COUNT -->115<!-- /MODELS_COUNT --> open-source models in archive →</a></p>
 
 ---
 

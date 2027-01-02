@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **114** models.
+Total indexed: **115** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[pewdsiepie/Ajax-9B](./2027-01-02-ajax-9b.md)** ([Source](https://huggingface.co/pewdsiepie/Ajax-9B))  
+  Ajax-9B is a multimodal image and text understanding model from pewdsiepie. A small but strong model. Ajax is a fine-tuned Qwen 3.5 9B, trained to be better at searching the web and agent tasks, specifically for and best run via Odysseus.
 
 * **[pewdsiepie/Ajax-9B-GGUF](./2027-01-02-ajax-9b-gguf.md)** ([Source](https://huggingface.co/pewdsiepie/Ajax-9B-GGUF))  
   Ajax-9B-GGUF is a machine learning tasks model from pewdsiepie. The 32-bit file Hugging Face lists is the adapter, not a 32-bit model.
