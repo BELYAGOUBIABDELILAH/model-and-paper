@@ -1,10 +1,13 @@
 # Research Papers Archive
 
-Total indexed: **115** papers.
+Total indexed: **116** papers.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design](./2027-01-02-abforge-advancing-experimental-reasoning-in-llms-from-verifi.md)** ([Source](https://huggingface.co/papers/2612.49973))  
+  Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both.
 
 * **[It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers](./2027-01-01-it-takes-two-learning-from-replayed-robot-failures-via-proac.md)** ([Source](https://huggingface.co/papers/2612.51119))  
   A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error.
