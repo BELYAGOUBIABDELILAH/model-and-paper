@@ -1,10 +1,13 @@
 # Open-Source Models Archive
 
-Total indexed: **113** models.
+Total indexed: **114** models.
 
 [← Back to Model & Paper](https://github.com/BELYAGOUBIABDELILAH/model-and-paper)
 
 ---
+
+* **[pewdsiepie/Ajax-9B-GGUF](./2027-01-02-ajax-9b-gguf.md)** ([Source](https://huggingface.co/pewdsiepie/Ajax-9B-GGUF))  
+  Ajax-9B-GGUF is a machine learning tasks model from pewdsiepie. The 32-bit file Hugging Face lists is the adapter, not a 32-bit model.
 
 * **[riverai-org/River-1-Base](./2027-01-01-river-1-base.md)** ([Source](https://huggingface.co/riverai-org/River-1-Base))  
   River-1-Base is a text generation model from riverai-org. River-1 Base is a 2.66T-parameter (52.8B active per token, 50.4× sparsity), native 1M-context pretrained Mixture-of-Experts foundation model trained on 15.42T tokens.
